@@ -110,7 +110,7 @@ export const facultyData: FacultyMember = {
   "recentPublications": [
     {
       "type": "Conference",
-      "title": "Instruction-Guided Self-Correction in LLMs for English–Bengali Translation",
+      "title": "Instruction-Guided Self-Correction in LLMs for Englishâ€“Bengali Translation",
       "authors": "Usama Ibna Alam, Mohammad Ariful Haque",
       "venue": "International Conference on Electrical Information and Communication Technology (EICT)",
       "year": 2024,
@@ -173,7 +173,20 @@ export const facultyData: FacultyMember = {
     "Junior Scholarship (Talent pool), Chittagong Education Board, Bangladesh",
     "Primary Scholarship (Talent pool), Chittagong Education Board, Bangladesh"
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Usama%20Ibna%20Alam%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Usama%20Ibna%20Alam"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Usama%20Ibna%20Alam"
+    }
+  ]
 };
 
 export default facultyData;

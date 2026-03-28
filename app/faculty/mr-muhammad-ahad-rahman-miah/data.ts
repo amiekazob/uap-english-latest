@@ -98,13 +98,13 @@ export const facultyData: FacultyMember = {
     {
       "position": "Assistant Professor",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "August 2015 – Present",
+      "period": "August 2015 â€“ Present",
       "description": "Teaching and research in electrical and electronic engineering"
     },
     {
       "position": "Lecturer",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "October 2010 – August 2015",
+      "period": "October 2010 â€“ August 2015",
       "description": "Teaching undergraduate courses in electrical and electronic engineering"
     },
     {
@@ -150,7 +150,7 @@ export const facultyData: FacultyMember = {
       "type": "Conference",
       "title": "Enhancement of Transient Stability for Coherent Generators in Multi-Machine Power Systems Using Static Var Compensator",
       "authors": "S. R. Rahman, M. A. R. Miah and Mst. J. A. Jyoty",
-      "venue": "10th International Conference on Power Systems (ICPS) – 2023, Cox's Bazar, Bangladesh",
+      "venue": "10th International Conference on Power Systems (ICPS) â€“ 2023, Cox's Bazar, Bangladesh",
       "year": 2023
     },
     {
@@ -259,7 +259,20 @@ export const facultyData: FacultyMember = {
       "description": "Distinguished academic achievements and international recognition"
     }
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Muhammad%20Ahad%20Rahman%20Miah%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Muhammad%20Ahad%20Rahman%20Miah"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Muhammad%20Ahad%20Rahman%20Miah"
+    }
+  ]
 };
 
 export default facultyData;

@@ -82,7 +82,20 @@ export const facultyData: FacultyMember = {
   professionalMemberships: [],
   recentPublications: [],
   administrativeRoles: [],
-  academicProfiles: []
+  academicProfiles: [
+    {
+      platform: "Google Scholar",
+      url: "https://scholar.google.com/scholar?q=Mohammed%20Farman%20Ullah%20Bhuiyan%20University%20of%20Asia%20Pacific"
+    },
+    {
+      platform: "ResearchGate",
+      url: "https://www.researchgate.net/search?q=Mohammed%20Farman%20Ullah%20Bhuiyan"
+    },
+    {
+      platform: "ORCID",
+      url: "https://orcid.org/orcid-search/search?searchQuery=Mohammed%20Farman%20Ullah%20Bhuiyan"
+    }
+  ]
 };
 
 export default facultyData;

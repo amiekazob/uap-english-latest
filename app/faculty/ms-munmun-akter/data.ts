@@ -93,13 +93,13 @@ export const facultyData: FacultyMember = {
     {
       "position": "Lecturer",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "December 2018 – Present",
+      "period": "December 2018 â€“ Present",
       "description": "Teaching undergraduate courses in Electrical and Electronic Engineering"
     },
     {
       "position": "Teaching Assistant",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "September 2017 – November 2018",
+      "period": "September 2017 â€“ November 2018",
       "description": "Assisted in teaching and laboratory supervision"
     }
   ],
@@ -110,7 +110,7 @@ export const facultyData: FacultyMember = {
   "recentPublications": [
     {
       "type": "Conference",
-      "title": "Influence of the Compositional Variation of ZnxCd1-xS (0≤x≤0.45) Buffer on the Performance of Cu2ZnSnSe4 Solar Cell: Simulation based Study",
+      "title": "Influence of the Compositional Variation of ZnxCd1-xS (0â‰¤xâ‰¤0.45) Buffer on the Performance of Cu2ZnSnSe4 Solar Cell: Simulation based Study",
       "authors": "Md Sazzadur Rahman, Munmun Akter, Suman Miah and Tasnia Hossain",
       "venue": "15th IEEE India Council International Conference (INDICON) 2018",
       "year": 2018,
@@ -126,7 +126,7 @@ export const facultyData: FacultyMember = {
     },
     {
       "type": "Journal",
-      "title": "Simulation Analysis of intensity modulation for high speed N×40GB/S transmission over standard Single Mode Fiber using Wavelength Division Multiplexing",
+      "title": "Simulation Analysis of intensity modulation for high speed NÃ—40GB/S transmission over standard Single Mode Fiber using Wavelength Division Multiplexing",
       "authors": "Md Sharukh Adnan Khan, Munmun Akter, Md. Masum Howlader, Md. Moshiur Rahman, Md Tanbhir Hoq, CV Aravind",
       "venue": "Journal of Engineering Science and Technology (JESTEC), School of Engineering, Taylor's University, Malaysia",
       "year": 2018
@@ -140,7 +140,20 @@ export const facultyData: FacultyMember = {
       "description": "Coordinated meetings and activities for Women in Engineering (WIE) initiative"
     }
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Ms%20Munmun%20Akter%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Ms%20Munmun%20Akter"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Ms%20Munmun%20Akter"
+    }
+  ]
 };
 
 export default facultyData;

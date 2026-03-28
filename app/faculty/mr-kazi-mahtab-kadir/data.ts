@@ -182,7 +182,7 @@ export const facultyData: FacultyMember = {
     {
       "type": "Journal",
       "title": "Implementation of Efficient B2G and V2G in Practical Cases",
-      "authors": "Khan, M. S. A., Kadir, K. M., Alam, M. I. I., Alam, M. K., Wong, J., Iqbal, A., … Iqbal, A.",
+      "authors": "Khan, M. S. A., Kadir, K. M., Alam, M. I. I., Alam, M. K., Wong, J., Iqbal, A., â€¦ Iqbal, A.",
       "venue": "Journal of Electronic Science and Technology",
       "year": 2018,
       "doi": "10.11989/JEST.1674-862X.80715105"
@@ -205,7 +205,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Kazi%20Mahtab%20Kadir%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Kazi%20Mahtab%20Kadir"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Kazi%20Mahtab%20Kadir"
+    }
+  ]
 };
 
 export default facultyData;

@@ -100,13 +100,13 @@ export const facultyData: FacultyMember = {
     {
       "position": "Assistant Professor",
       "institute": "University of Asia Pacific, Department of EEE",
-      "period": "June 2020 – till date",
+      "period": "June 2020 â€“ till date",
       "description": "Teaching undergraduate and graduate courses, conducting research in power electronics and IoT applications"
     },
     {
       "position": "Lecturer",
       "institute": "University of Asia Pacific, Department of EEE",
-      "period": "October 2010 – June 2020",
+      "period": "October 2010 â€“ June 2020",
       "description": "Teaching undergraduate courses and conducting research in electrical and electronic engineering"
     }
   ],
@@ -155,7 +155,20 @@ export const facultyData: FacultyMember = {
       "description": "Developed a commercial home automation product named OHOM IoT Bulb Holder"
     }
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Md.%20Khairul%20Alam%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Md.%20Khairul%20Alam"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Md.%20Khairul%20Alam"
+    }
+  ]
 };
 
 export default facultyData;

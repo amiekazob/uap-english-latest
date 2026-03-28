@@ -111,7 +111,20 @@ export const facultyData: FacultyMember = {
       "description": "University Merit Scholarship (July 2021, July 2022, Jan 2023, July 2023), Dean's List Scholarship (Jan 2021, Jan 2022, Jan 2023)"
     }
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=MD.%20Sharif%20Uddin%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=MD.%20Sharif%20Uddin"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=MD.%20Sharif%20Uddin"
+    }
+  ]
 };
 
 export default facultyData;

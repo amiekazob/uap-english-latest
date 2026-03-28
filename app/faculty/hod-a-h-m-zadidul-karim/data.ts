@@ -105,19 +105,19 @@ export const facultyData: FacultyMember = {
     {
       "position": "Associate Professor",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "April 2016 – Present",
+      "period": "April 2016 â€“ Present",
       "description": "Teaching undergraduate and graduate courses, conducting research in medical image processing and deep learning applications"
     },
     {
       "position": "Assistant Professor",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "November 2010 – April 2016",
+      "period": "November 2010 â€“ April 2016",
       "description": "Teaching undergraduate courses and conducting research in biomedical signal processing"
     },
     {
       "position": "Lecturer",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "April 2007 – October 2010",
+      "period": "April 2007 â€“ October 2010",
       "description": "Teaching undergraduate courses in electrical and electronic engineering"
     }
   ],
@@ -164,7 +164,20 @@ export const facultyData: FacultyMember = {
       "description": "Dhaka, Bangladesh"
     }
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=A.%20H.%20M.%20Zadidul%20Karim%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=A.%20H.%20M.%20Zadidul%20Karim"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=A.%20H.%20M.%20Zadidul%20Karim"
+    }
+  ]
 };
 
 export default facultyData;

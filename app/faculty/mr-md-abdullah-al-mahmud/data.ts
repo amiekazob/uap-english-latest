@@ -242,7 +242,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Md.%20Abdullah%20Al%20Mahmud%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Md.%20Abdullah%20Al%20Mahmud"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Md.%20Abdullah%20Al%20Mahmud"
+    }
+  ]
 };
 
 export default facultyData;

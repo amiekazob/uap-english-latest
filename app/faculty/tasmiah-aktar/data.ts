@@ -82,7 +82,20 @@ export const facultyData: FacultyMember = {
   professionalMemberships: [],
   recentPublications: [],
   administrativeRoles: [],
-  academicProfiles: []
+  academicProfiles: [
+    {
+      platform: "Google Scholar",
+      url: "https://scholar.google.com/scholar?q=Ms.%20Tasmiah%20Aktar%20University%20of%20Asia%20Pacific"
+    },
+    {
+      platform: "ResearchGate",
+      url: "https://www.researchgate.net/search?q=Ms.%20Tasmiah%20Aktar"
+    },
+    {
+      platform: "ORCID",
+      url: "https://orcid.org/orcid-search/search?searchQuery=Ms.%20Tasmiah%20Aktar"
+    }
+  ]
 };
 
 export default facultyData;

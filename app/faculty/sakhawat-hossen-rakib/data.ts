@@ -114,7 +114,7 @@ export const facultyData: FacultyMember = {
     {
       "position": "Lecturer",
       "institute": "Department of EEE, University of Asia Pacific, Bangladesh",
-      "period": "September 2016 – Current"
+      "period": "September 2016 â€“ Current"
     },
     {
       "position": "Research Assistant",
@@ -292,7 +292,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Sakhawat%20Hossen%20Rakib%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Sakhawat%20Hossen%20Rakib"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Sakhawat%20Hossen%20Rakib"
+    }
+  ]
 };
 
 export default facultyData;

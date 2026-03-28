@@ -137,7 +137,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Dewan%20Ashikur%20Rahaman%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Dewan%20Ashikur%20Rahaman"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Dewan%20Ashikur%20Rahaman"
+    }
+  ]
 };
 
 export default facultyData;

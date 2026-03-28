@@ -82,8 +82,20 @@ export const facultyData: FacultyMember = {
   professionalMemberships: [],
   recentPublications: [],
   administrativeRoles: [],
-  academicProfiles: []
+  academicProfiles: [
+    {
+      platform: "Google Scholar",
+      url: "https://scholar.google.com/scholar?q=Mehnaz%20Tazeen%20Choudhury%20University%20of%20Asia%20Pacific"
+    },
+    {
+      platform: "ResearchGate",
+      url: "https://www.researchgate.net/search?q=Mehnaz%20Tazeen%20Choudhury"
+    },
+    {
+      platform: "ORCID",
+      url: "https://orcid.org/orcid-search/search?searchQuery=Mehnaz%20Tazeen%20Choudhury"
+    }
+  ]
 };
 
 export default facultyData;
-

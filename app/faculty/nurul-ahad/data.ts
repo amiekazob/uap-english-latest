@@ -71,7 +71,7 @@ export const facultyData: FacultyMember = {
   title: "Assistant Professor",
   role: "Assistant Professor",
   image: "/images/faculties/nurul-ahad.jpg",
-  bio: "Nurul Ahad finds joy in the beauty of language and participates in what David Whyte calls “the conversational nature of reality,” constantly seeking a language large enough to live and exist more fully. His academic interests include Romantic and Modern poetry and Shakespearean studies. Generally, he is drawn to the philosophical and aesthetic questions that literature raises about human experience, nature and artistic expression. He takes delight in teaching, thinking and chatting about how poetic and dramatic forms engage with imagination, perception and the Eliotic “still point” where word turns the world.",
+  bio: "Nurul Ahad finds joy in the beauty of language and participates in what David Whyte calls â€œthe conversational nature of reality,â€ constantly seeking a language large enough to live and exist more fully. His academic interests include Romantic and Modern poetry and Shakespearean studies. Generally, he is drawn to the philosophical and aesthetic questions that literature raises about human experience, nature and artistic expression. He takes delight in teaching, thinking and chatting about how poetic and dramatic forms engage with imagination, perception and the Eliotic â€œstill pointâ€ where word turns the world.",
   email: "nurulahad@uap-bd.edu",
   phone: "Office Ext: 312",
   room: "",
@@ -94,7 +94,20 @@ export const facultyData: FacultyMember = {
   professionalMemberships: [],
   recentPublications: [],
   administrativeRoles: [],
-  academicProfiles: [],
+  academicProfiles: [
+    {
+      platform: "Google Scholar",
+      url: "https://scholar.google.com/scholar?q=Nurul%20Ahad%20University%20of%20Asia%20Pacific"
+    },
+    {
+      platform: "ResearchGate",
+      url: "https://www.researchgate.net/search?q=Nurul%20Ahad"
+    },
+    {
+      platform: "ORCID",
+      url: "https://orcid.org/orcid-search/search?searchQuery=Nurul%20Ahad"
+    }
+  ],
   presentations: [
     {
       title:

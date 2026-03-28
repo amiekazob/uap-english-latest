@@ -100,37 +100,37 @@ export const facultyData: FacultyMember = {
     {
       "position": "Professor",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "September 2016 – Present",
+      "period": "September 2016 â€“ Present",
       "description": "Leading research and teaching in electrical and electronic engineering"
     },
     {
       "position": "Professor",
       "institute": "Department of Electrical & Computer Engineering, Presidency University, Dhaka",
-      "period": "May 2005 – September 2016",
+      "period": "May 2005 â€“ September 2016",
       "description": "Research and academic leadership in electrical and computer engineering"
     },
     {
       "position": "Professor",
       "institute": "Department of Electrical & Electronic Engineering, Dhaka University of Engineering & Technology, Gazipur",
-      "period": "October 2002 – May 2005",
+      "period": "October 2002 â€“ May 2005",
       "description": "Advanced research and teaching responsibilities"
     },
     {
       "position": "Associate Professor",
       "institute": "Department of Electrical & Electronic Engineering, Dhaka University of Engineering & Technology, Gazipur",
-      "period": "May 1999 – October 2002",
+      "period": "May 1999 â€“ October 2002",
       "description": "Research supervision and curriculum development"
     },
     {
       "position": "Assistant Professor",
       "institute": "Department of Electrical & Electronic Engineering, Dhaka University of Engineering & Technology, Gazipur",
-      "period": "January 1992 – May 1999",
+      "period": "January 1992 â€“ May 1999",
       "description": "Teaching and research in electrical and electronic engineering"
     },
     {
       "position": "Lecturer",
       "institute": "Department of Electrical & Electronic Engineering, Dhaka University of Engineering & Technology, Gazipur",
-      "period": "October 1988 – January 1992",
+      "period": "October 1988 â€“ January 1992",
       "description": "Initial academic position focusing on undergraduate teaching"
     }
   ],
@@ -437,7 +437,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Dr%20Tapan%20Kumar%20Chakraborty%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Dr%20Tapan%20Kumar%20Chakraborty"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Dr%20Tapan%20Kumar%20Chakraborty"
+    }
+  ]
 };
 
 export default facultyData;

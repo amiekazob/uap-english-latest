@@ -82,8 +82,20 @@ export const facultyData: FacultyMember = {
   professionalMemberships: [],
   recentPublications: [],
   administrativeRoles: [],
-  academicProfiles: []
+  academicProfiles: [
+    {
+      platform: "Google Scholar",
+      url: "https://scholar.google.com/scholar?q=Niger%20Afroz%20Islam%20University%20of%20Asia%20Pacific"
+    },
+    {
+      platform: "ResearchGate",
+      url: "https://www.researchgate.net/search?q=Niger%20Afroz%20Islam"
+    },
+    {
+      platform: "ORCID",
+      url: "https://orcid.org/orcid-search/search?searchQuery=Niger%20Afroz%20Islam"
+    }
+  ]
 };
 
 export default facultyData;
-

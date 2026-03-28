@@ -113,12 +113,12 @@ export const facultyData: FacultyMember = {
     {
       "position": "Assistant Professor",
       "institute": "Department of EEE, University of Asia Pacific, Bangladesh",
-      "period": "April 2011 – Till date"
+      "period": "April 2011 â€“ Till date"
     },
     {
       "position": "Lecturer",
       "institute": "Department of EEE, University of Asia Pacific, Bangladesh",
-      "period": "September 2006 – March 2011"
+      "period": "September 2006 â€“ March 2011"
     }
   ],
   "researchExperience": [
@@ -227,7 +227,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Salma%20Nazia%20Rahman%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Salma%20Nazia%20Rahman"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Salma%20Nazia%20Rahman"
+    }
+  ]
 };
 
 export default facultyData;

@@ -111,7 +111,20 @@ export const facultyData: FacultyMember = {
       "description": "University Merit Scholarship (6 out of 7 semesters), Dean's List Award (3 out of 4 levels)"
     }
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=MD.%20Sabbir%20Ahmed%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=MD.%20Sabbir%20Ahmed"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=MD.%20Sabbir%20Ahmed"
+    }
+  ]
 };
 
 export default facultyData;

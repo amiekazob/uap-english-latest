@@ -142,7 +142,7 @@ export const facultyData: FacultyMember = {
     },
     {
       "type": "Journal",
-      "title": "Cubic Silicon Carbide (3C–SiC) as a buffer layer for high efficiency and highly stable CdTe solar cell",
+      "title": "Cubic Silicon Carbide (3Câ€“SiC) as a buffer layer for high efficiency and highly stable CdTe solar cell",
       "authors": "Jannatun Noor Sameera, Mohammad Aminul Islam, Saiful Islam, Tasnia Hossain, M. K. Sobayel, Md. Akhtaruzzaman, Nowshad Amin, Mohammad Junaebur Rashid",
       "venue": "Optical Materials",
       "year": 2022,
@@ -228,7 +228,7 @@ export const facultyData: FacultyMember = {
     },
     {
       "type": "Journal",
-      "title": "Stress distribution of 12 μm thick crack free continuous GaN on patterned Si (110) substrate",
+      "title": "Stress distribution of 12 Î¼m thick crack free continuous GaN on patterned Si (110) substrate",
       "authors": "T. Hossain, J. Wang, E. Frayssinet, S. Chenot, M. Leroux, B. Damilano, F. Demangeot, L. Durand, A. Ponchet, M. J. Rashid, F. Semond, and Y. Cordier",
       "venue": "Physica status solidi C",
       "year": 2013
@@ -236,14 +236,27 @@ export const facultyData: FacultyMember = {
     {
       "type": "Journal",
       "title": "Dirac point and edge states in a microwave realization of tight-binding graphene-like structures",
-      "authors": "U. Kuhl, S. Barkhofen, T. Tudorovskiy, H.J. Stöckmann, T. Hossain, L. de Forges de Parny, and F. Mortessagne",
+      "authors": "U. Kuhl, S. Barkhofen, T. Tudorovskiy, H.J. StÃ¶ckmann, T. Hossain, L. de Forges de Parny, and F. Mortessagne",
       "venue": "Physical Review B",
       "year": 2010,
       "doi": "094308"
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Dr.%20Tasnia%20Hossain%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Dr.%20Tasnia%20Hossain"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Dr.%20Tasnia%20Hossain"
+    }
+  ]
 };
 
 export default facultyData;

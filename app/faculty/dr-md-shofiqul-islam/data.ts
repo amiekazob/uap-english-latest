@@ -127,22 +127,22 @@ export const facultyData: FacultyMember = {
     {
       "position": "Associate Professor",
       "institute": "Electrical and Computer Engineering (ECE), King Abdulaziz University, Jeddah, Saudi Arabia",
-      "period": "Dec 2012 – Aug 2024"
+      "period": "Dec 2012 â€“ Aug 2024"
     },
     {
       "position": "Associate Professor",
       "institute": "Electrical and Electronic Engineering (EEE), Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh",
-      "period": "July 2009 – Dec 2012"
+      "period": "July 2009 â€“ Dec 2012"
     },
     {
       "position": "Assistant Professor",
       "institute": "Electrical and Electronic Engineering (EEE), Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh",
-      "period": "Aug 2002 – July 2009"
+      "period": "Aug 2002 â€“ July 2009"
     },
     {
       "position": "Lecturer",
       "institute": "Electrical and Electronic Engineering (EEE), Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh",
-      "period": "Nov 1999 – Aug 2002"
+      "period": "Nov 1999 â€“ Aug 2002"
     },
     {
       "position": "Part time/ Adjunct Faculty",
@@ -578,7 +578,7 @@ export const facultyData: FacultyMember = {
     },
     {
       "type": "Conference",
-      "title": "Peak Emission Wavelength Tuning for Light Emitting Diodes and Lasers for InGaN − delta InyGa1−y Quantum Well by varying the Composition of the Delta well",
+      "title": "Peak Emission Wavelength Tuning for Light Emitting Diodes and Lasers for InGaN âˆ’ delta InyGa1âˆ’y Quantum Well by varying the Composition of the Delta well",
       "authors": "Saumya Biswas, Ifana Mahbub, Md. Shofiqul Islam, Saugata Biswas",
       "venue": "Conference on Electron Devices (CDE), Valladolid, Spain",
       "year": 2013,
@@ -813,7 +813,20 @@ export const facultyData: FacultyMember = {
     "Realization of High Aspect Ratio Out of Plane Hollow Silicon Microneedle by Optimizing the Etch Processes and Investigation of its Mechanical Stability for Biomedical Application",
     "Electrical Characteristics of Boron Doped Si Microneedles Grown by VLS Mechanism"
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Dr.%20Md.%20Shofiqul%20Islam%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Dr.%20Md.%20Shofiqul%20Islam"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Dr.%20Md.%20Shofiqul%20Islam"
+    }
+  ]
 };
 
 export default facultyData;

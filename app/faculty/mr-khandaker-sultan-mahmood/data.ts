@@ -177,7 +177,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Mr%20Khandaker%20Sultan%20Mahmood%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Mr%20Khandaker%20Sultan%20Mahmood"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Mr%20Khandaker%20Sultan%20Mahmood"
+    }
+  ]
 };
 
 export default facultyData;

@@ -91,19 +91,19 @@ export const facultyData: FacultyMember = {
     {
       "position": "Assistant Professor, Department of EEE",
       "institute": "University of Asia Pacific, Bangladesh",
-      "period": "April 2018 – till date",
+      "period": "April 2018 â€“ till date",
       "description": "Current position as Assistant Professor in the Department of Electrical and Electronic Engineering"
     },
     {
       "position": "Assistant Professor, Department of EEE",
       "institute": "United International University, Bangladesh",
-      "period": "February 2014 – March 2018",
+      "period": "February 2014 â€“ March 2018",
       "description": "Assistant Professor in the Department of Electrical and Electronic Engineering"
     },
     {
       "position": "Engineer",
       "institute": "Robi Axiata Limited (formerly known as Aktel)",
-      "period": "September 2005 – July 2009",
+      "period": "September 2005 â€“ July 2009",
       "description": "Professional engineering role in telecommunications industry"
     }
   ],
@@ -207,7 +207,20 @@ export const facultyData: FacultyMember = {
       "description": "Monash Graduate Scholarship (MGS) and Gippsland Fee Remission Scholarship (GFRS) from Monash University (2009-2013), 2nd position in Research poster design competition at Monash University (2010), Dean's list scholarship in freshman, sophomore, junior and senior level (2005-2009), Board Merit Scholarship in HSC examination (1999), Board Merit Scholarship in SSC examination (1997)"
     }
   ],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Dr.%20Tishna%20Sabrina%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Dr.%20Tishna%20Sabrina"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Dr.%20Tishna%20Sabrina"
+    }
+  ]
 };
 
 export default facultyData;

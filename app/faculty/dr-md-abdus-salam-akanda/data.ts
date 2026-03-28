@@ -84,7 +84,20 @@ export const facultyData: FacultyMember = {
   "professionalMemberships": [],
   "recentPublications": [],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Dr%20Md%20Abdus%20Salam%20Akanda%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Dr%20Md%20Abdus%20Salam%20Akanda"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Dr%20Md%20Abdus%20Salam%20Akanda"
+    }
+  ]
 };
 
 export default facultyData;

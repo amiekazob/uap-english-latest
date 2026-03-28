@@ -93,13 +93,13 @@ export const facultyData: FacultyMember = {
     {
       "position": "Assistant Professor",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "2012 – Present",
+      "period": "2012 â€“ Present",
       "description": "Teaching and research in electrical and electronic engineering with focus on biomedical applications"
     },
     {
       "position": "Lecturer",
       "institute": "Department of EEE, University of Asia Pacific",
-      "period": "2008 – 2012",
+      "period": "2008 â€“ 2012",
       "description": "Undergraduate teaching and curriculum development"
     }
   ],
@@ -147,7 +147,20 @@ export const facultyData: FacultyMember = {
     }
   ],
   "administrativeRoles": [],
-  "academicProfiles": []
+  "academicProfiles": [
+    {
+      "platform": "Google Scholar",
+      "url": "https://scholar.google.com/scholar?q=Muhammad%20Towhidur%20Rahman%20University%20of%20Asia%20Pacific"
+    },
+    {
+      "platform": "ResearchGate",
+      "url": "https://www.researchgate.net/search?q=Muhammad%20Towhidur%20Rahman"
+    },
+    {
+      "platform": "ORCID",
+      "url": "https://orcid.org/orcid-search/search?searchQuery=Muhammad%20Towhidur%20Rahman"
+    }
+  ]
 };
 
 export default facultyData;
