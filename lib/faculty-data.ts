@@ -116,12 +116,6 @@ export const facultyMembers: FacultyMember[] = [
     role: "Lecturer",
   },
   {
-    id: "iffat-jahan-suchona",
-    name: "Ms. Iffat Jahan Suchona",
-    designation: "Lecturer",
-    role: "Lecturer",
-  },
-  {
     id: "fariha-rubaiyat-khan",
     name: "Ms. Fariha Rubaiyat Khan",
     designation: "Lecturer",
