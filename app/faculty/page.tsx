@@ -27,6 +27,8 @@ const FacultyCard = ({ member }: { member: FacultyMember }) => {
           <p className="text-sm text-indigo-700 font-semibold mt-1">
             {member.designation}
           </p>
+          <p className="text-sm text-gray-700 mt-1">{member.department}</p>
+          <p className="text-xs text-gray-500">{member.school}</p>
         </div>
         <Button asChild className="mt-2">
           <Link href={profileLink}>
@@ -60,9 +62,10 @@ const HodCard = ({ member }: { member: FacultyMember }) => {
           <p className="text-lg lg:text-xl text-indigo-700 font-semibold">
             {member.designation}
           </p>
-          <p className="text-gray-700">
-            Head of the Department, Department of English.
-          </p>
+          <div className="space-y-1">
+            <p className="text-gray-700">{member.department}</p>
+            <p className="text-sm text-gray-500">{member.school}</p>
+          </div>
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
             <Button
               asChild

@@ -57,6 +57,8 @@ export function FacultyPreview() {
                     <p className="text-sm text-purple-700 font-semibold">
                       {member.designation}
                     </p>
+                    <p className="text-sm text-gray-700 mt-1">{member.department}</p>
+                    <p className="text-xs text-gray-500">{member.school}</p>
                   </div>
                   <Button
                     asChild
