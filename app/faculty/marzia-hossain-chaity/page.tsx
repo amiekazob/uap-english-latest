@@ -15,6 +15,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
+import { facultyMembers } from "@/lib/faculty-data";
 export const metadata: Metadata = {
   title: `${facultyData.name} - Department of English, UAP`,
   description: `Profile of ${facultyData.name}, ${facultyData.title} at the Department of English, University of Asia Pacific (UAP).`,
@@ -22,7 +23,10 @@ export const metadata: Metadata = {
 
 export default function FacultyProfilePage() {
   const member = facultyData;
-
+
+  const facultyMeta = facultyMembers.find((f) => f.id === member.id);
+  const department = facultyMeta?.department ?? "Department of English";
+  const school = facultyMeta?.school ?? "School of Humanities and Social Science";
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 via-purple-50 to-indigo-50">
       <div className="container mx-auto px-4 py-6">
@@ -48,6 +52,8 @@ export default function FacultyProfilePage() {
             <Badge className="mt-4 bg-indigo-600 text-white px-4 py-1 text-sm">
               {member.title}
             </Badge>
+            <p className="text-sm text-gray-700 mt-2">{department}</p>
+            <p className="text-xs text-gray-500">{school}</p>
           </div>
 
           <div className="flex-1 space-y-4">
@@ -117,7 +123,7 @@ export default function FacultyProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.researchInterests.map((area, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{area}</span>
                   </li>
                 ))}
@@ -171,7 +177,7 @@ export default function FacultyProfilePage() {
                 <ul className="space-y-2 text-gray-700 text-sm">
                   {member.professionalMemberships.map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="text-indigo-600 mr-2">•</span>
+                      <span className="text-indigo-600 mr-2">â€¢</span>
                       <span>{item}</span>
                     </li>
                   ))}
@@ -273,7 +279,7 @@ export default function FacultyProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.coursesTaught.map((course, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{course}</span>
                   </li>
                 ))}

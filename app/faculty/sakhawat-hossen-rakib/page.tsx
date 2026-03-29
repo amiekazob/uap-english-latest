@@ -6,9 +6,13 @@ import { Mail, Phone, MapPin, Star, ArrowLeft, Award, Users, FileText, Calendar,
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
+import { facultyMembers } from "@/lib/faculty-data";
 export async function generateMetadata(): Promise<Metadata> {
   const member = facultyData;
-  
+  
+  const facultyMeta = facultyMembers.find((f) => f.id === member.id);
+  const department = facultyMeta?.department ?? "Department of English";
+  const school = facultyMeta?.school ?? "School of Humanities and Social Science";
   if (!member) {
     return {
       title: 'Faculty Member Not Found',
@@ -31,7 +35,10 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function FacultyProfilePage() {
   const member = facultyData;
-
+
+  const facultyMeta = facultyMembers.find((f) => f.id === member.id);
+  const department = facultyMeta?.department ?? "Department of English";
+  const school = facultyMeta?.school ?? "School of Humanities and Social Science";
   if (!member) {
     return <div>Faculty member not found</div>;
   }
@@ -98,6 +105,8 @@ export default function FacultyProfilePage() {
               <p className="text-xl text-indigo-600 font-semibold mb-6">
                 {member.title}
               </p>
+            <p className="text-sm text-gray-700 mt-2">{department}</p>
+            <p className="text-xs text-gray-500">{school}</p>
               
               {/* Contact Info */}
               <div className="flex flex-col sm:flex-row gap-4 mb-8">

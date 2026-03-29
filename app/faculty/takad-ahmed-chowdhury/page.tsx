@@ -21,6 +21,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
+import { facultyMembers } from "@/lib/faculty-data";
 export const metadata: Metadata = {
   title: "Mr. Takad Ahmed Chowdhury - Department of English, UAP",
   description:
@@ -29,7 +30,10 @@ export const metadata: Metadata = {
 
 export default function TakadAhmedChowdhuryProfilePage() {
   const member = facultyData;
-
+
+  const facultyMeta = facultyMembers.find((f) => f.id === member.id);
+  const department = facultyMeta?.department ?? "Department of English";
+  const school = facultyMeta?.school ?? "School of Humanities and Social Science";
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 via-purple-50 to-indigo-50">
       <div className="container mx-auto px-4 py-6">
@@ -64,6 +68,8 @@ export default function TakadAhmedChowdhuryProfilePage() {
             <p className="text-lg md:text-xl text-indigo-700 font-semibold">
               {member.title}
             </p>
+            <p className="text-sm text-gray-700 mt-2">{department}</p>
+            <p className="text-xs text-gray-500">{school}</p>
             <div className="flex flex-col sm:flex-row gap-4 text-sm text-gray-700">
               {member.email && (
                 <div className="flex items-center">
@@ -124,7 +130,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.researchInterests.map((area, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{area}</span>
                   </li>
                 ))}
@@ -142,7 +148,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
                 <ul className="space-y-2 text-gray-700 text-sm">
                   {member.academicScholarships.map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="text-indigo-600 mr-2">•</span>
+                      <span className="text-indigo-600 mr-2">â€¢</span>
                       <span>{item}</span>
                     </li>
                   ))}
@@ -163,7 +169,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
             <ul className="space-y-2 text-gray-700 text-sm">
               {member.professionalMemberships?.map((item, index) => (
                 <li key={index} className="flex items-start">
-                  <span className="text-indigo-600 mr-2">•</span>
+                  <span className="text-indigo-600 mr-2">â€¢</span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -183,7 +189,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.keynotes.map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{item.description}</span>
                   </li>
                 ))}
@@ -241,7 +247,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.trainings.map((t, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{t.description}</span>
                   </li>
                 ))}
@@ -262,7 +268,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.coursesTaught.map((course, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{course}</span>
                   </li>
                 ))}
@@ -321,7 +327,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.translations.map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{item.details}</span>
                   </li>
                 ))}
@@ -342,7 +348,7 @@ export default function TakadAhmedChowdhuryProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.newspaperArticles.map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">•</span>
+                    <span className="text-indigo-600 mr-2">â€¢</span>
                     <span>{item.citation}</span>
                   </li>
                 ))}

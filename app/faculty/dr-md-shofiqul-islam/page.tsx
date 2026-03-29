@@ -8,9 +8,13 @@ import { Mail, Star, ArrowLeft, Award, Users, FileText, Calendar, Trophy, Gradua
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
+import { facultyMembers } from "@/lib/faculty-data";
 export async function generateMetadata(): Promise<Metadata> {
   const member = facultyData;
-  
+  
+  const facultyMeta = facultyMembers.find((f) => f.id === member.id);
+  const department = facultyMeta?.department ?? "Department of English";
+  const school = facultyMeta?.school ?? "School of Humanities and Social Science";
   if (!member) {
     return {
       title: 'Faculty Member Not Found',
@@ -29,7 +33,10 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function FacultyProfilePage() {
   const member = facultyData;
-
+
+  const facultyMeta = facultyMembers.find((f) => f.id === member.id);
+  const department = facultyMeta?.department ?? "Department of English";
+  const school = facultyMeta?.school ?? "School of Humanities and Social Science";
   if (!member) {
     notFound();
   }
@@ -96,6 +103,8 @@ export default function FacultyProfilePage() {
               <p className="text-xl text-indigo-600 font-semibold mb-6">
                 {member.title}
               </p>
+            <p className="text-sm text-gray-700 mt-2">{department}</p>
+            <p className="text-xs text-gray-500">{school}</p>
               
               {/* Contact Info */}
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -172,7 +181,7 @@ export default function FacultyProfilePage() {
                       <ul className="space-y-2">
                         {research.focus.map((item, itemIndex) => (
                           <li key={itemIndex} className="text-gray-700 text-sm flex items-start">
-                            <span className="text-indigo-600 mr-2">✓</span>
+                            <span className="text-indigo-600 mr-2">âœ“</span>
                             {item}
                           </li>
                         ))}
@@ -308,7 +317,7 @@ export default function FacultyProfilePage() {
                   {member.ongoingWorks.map((work, index) => (
                     <div key={index} className="border-l-4 border-yellow-400 pl-4 bg-yellow-50 rounded-lg p-4">
                       <div className="flex items-start">
-                        <span className="text-yellow-600 mr-3 mt-1 text-lg">⚡</span>
+                        <span className="text-yellow-600 mr-3 mt-1 text-lg">âš¡</span>
                         <p className="text-gray-800 font-medium leading-relaxed">{work}</p>
                       </div>
                     </div>
