@@ -53,12 +53,12 @@ export function AlumniPortalNotification({ onClose }: AlumniPortalNotificationPr
 
   return (
     <div className={cn(
-      "fixed bottom-8 left-1/2 transform -translate-x-1/2 z-50 transition-all duration-500 ease-out",
+      "fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 z-50 transition-all duration-500 ease-out w-[calc(100vw-2rem)] max-w-md",
       isClosing ? "translate-y-full opacity-0 scale-95" : "translate-y-0 opacity-100 scale-100"
     )}>
       {/* Speech bubble style popup */}
       <div 
-        className="relative bg-white rounded-3xl shadow-2xl border-4 border-indigo-200 p-6 max-w-md mx-auto cursor-pointer hover:scale-105 transition-transform duration-200"
+        className="relative bg-white rounded-3xl shadow-2xl border-4 border-indigo-200 p-6 w-full mx-auto cursor-pointer sm:hover:scale-105 transition-transform duration-200"
         onClick={handlePopupClick}
       >
         {/* Close button */}

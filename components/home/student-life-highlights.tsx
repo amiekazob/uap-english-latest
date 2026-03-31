@@ -81,7 +81,7 @@ function JourneyStageCard({ activity, index }: { activity: StudentLifeType; inde
       </div>
       
       <div className="relative">
-        <Link href={`/campus-life/student-life-in-eee/${activity.slug}`} className="block">
+        <Link href={`/campus-life/student-life-in-english/${activity.slug}`} className="block">
           <Image
             src={activity.coverImage || activity.gallery?.[0]?.url || '/placeholder.jpg'}
             alt={activity.title}
@@ -109,7 +109,7 @@ function JourneyStageCard({ activity, index }: { activity: StudentLifeType; inde
         </div>
         
         <h3 className="font-bold text-lg mb-2 line-clamp-2">
-          <Link href={`/campus-life/student-life-in-eee/${activity.slug}`} className="hover:text-indigo-600 transition-colors duration-300">
+          <Link href={`/campus-life/student-life-in-english/${activity.slug}`} className="hover:text-indigo-600 transition-colors duration-300">
             {activity.title}
           </Link>
         </h3>
@@ -146,7 +146,7 @@ function JourneyStageCard({ activity, index }: { activity: StudentLifeType; inde
           "mt-auto w-full transition-all duration-300 text-white",
           getTimelineColor(activity.experienceType)
         )}>
-          <Link href={`/campus-life/student-life-in-eee/${activity.slug}`}>
+          <Link href={`/campus-life/student-life-in-english/${activity.slug}`}>
             Explore Experience
             <ChevronRight className="w-4 h-4 ml-2" />
           </Link>
@@ -179,7 +179,7 @@ export default function StudentLifeHighlights() {
             <Trophy className="w-10 h-10 text-pink-600 animate-pulse" />
           </div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Follow the transformative journey of our students from their first steps into university life to becoming accomplished electrical and electronic engineers. Each stage tells a unique story of growth, discovery, and achievement.
+            Follow the transformative journey of our students from their first steps into university life to becoming confident communicators, thinkers, and English graduates. Each stage tells a unique story of growth, discovery, and achievement.
           </p>
         </div>
         
@@ -199,7 +199,7 @@ export default function StudentLifeHighlights() {
         
         <div className="text-center">
           <Button asChild size="lg" className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white px-8 py-4 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
-            <Link href="/campus-life/student-life-in-eee">
+            <Link href="/campus-life/student-life-in-english">
               <GraduationCap className="w-5 h-5 mr-2" />
               Explore Complete Journey Stories
               <ChevronRight className="w-5 h-5 ml-2" />

@@ -15,21 +15,22 @@ export function generateMetadata({
   url,
   image
 }: SEOMetadataProps): Metadata {
+  const resolvedTitle = 'Dept. of English | UAP'
   return {
-    title,
+    title: resolvedTitle,
     description,
     keywords,
     openGraph: {
-      title,
+      title: resolvedTitle,
       description,
       url,
       images: image ? [{ url: image }] : undefined,
       type: 'website',
-      siteName: 'UAP EEE Department'
+      siteName: 'Dept. of English | UAP'
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: resolvedTitle,
       description,
       images: image ? [image] : undefined
     },
@@ -61,11 +62,11 @@ export function generateOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'Department of Electrical and Electronic Engineering - University of Asia Pacific',
-    alternateName: 'UAP EEE Department',
-    url: 'https://uap-eee.edu.bd',
-    logo: 'https://uap-eee.edu.bd/logo.png',
-    description: 'Leading department in electrical and electronic engineering education and research at University of Asia Pacific',
+    name: 'Department of English - University of Asia Pacific',
+    alternateName: 'Dept. of English | UAP',
+    url: 'https://uap-bd.edu',
+    logo: 'https://uap-bd.edu/images/logo.png',
+    description: 'Department of English at University of Asia Pacific (UAP).',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'House # 73, Road # 5A',
@@ -80,20 +81,20 @@ export function generateOrganizationSchema() {
       contactType: 'customer service'
     },
     sameAs: [
-      'https://www.facebook.com/uapeee',
+      'https://www.facebook.com/UAPBDDhaka/',
       'https://www.linkedin.com/school/university-of-asia-pacific',
-      'https://twitter.com/uapeee'
+      'https://twitter.com/uapbd'
     ],
-    foundingDate: '1996',
+    foundingDate: '2010',
     numberOfEmployees: '50-100',
     areaServed: 'Bangladesh',
     knowsAbout: [
-      'Electrical Engineering',
-      'Electronic Engineering',
-      'Power Systems',
-      'Telecommunications',
-      'Control Systems',
-      'Signal Processing'
+      'English Literature',
+      'Linguistics',
+      'Applied Linguistics',
+      'English Language Teaching',
+      'Writing Studies',
+      'Cultural Studies'
     ]
   }
 }
@@ -128,10 +129,10 @@ export function generateArticleSchema({
     },
     publisher: {
       '@type': 'Organization',
-      name: 'UAP EEE Department',
+      name: 'Dept. of English | UAP',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://uap-eee.edu.bd/logo.png'
+        url: 'https://uap-bd.edu/images/logo.png'
       }
     },
     datePublished,
@@ -183,7 +184,7 @@ export function generatePersonSchema({
     worksFor: {
       '@type': 'Organization',
       name: 'University of Asia Pacific',
-      department: 'Department of Electrical and Electronic Engineering'
+      department: 'Department of English'
     }
   }
 }
@@ -214,16 +215,16 @@ export function generateWebsiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'UAP EEE Department',
-    url: 'https://uap-eee.edu.bd',
-    description: 'Department of Electrical and Electronic Engineering at University of Asia Pacific',
+    name: 'Dept. of English | UAP',
+    url: 'https://uap-bd.edu',
+    description: 'Department of English at University of Asia Pacific (UAP).',
     publisher: {
       '@type': 'Organization',
       name: 'University of Asia Pacific'
     },
     potentialAction: {
       '@type': 'SearchAction',
-      target: 'https://uap-eee.edu.bd/search?q={search_term_string}',
+      target: 'https://uap-bd.edu/search?q={search_term_string}',
       'query-input': 'required name=search_term_string'
     }
   }

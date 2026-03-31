@@ -16,7 +16,7 @@ export function LeadershipMessage() {
     fluid: true,
     sources: [
       {
-        src: "https://youtu.be/x3W_aZg8tsA",
+        src: "https://youtu.be/UQGaZaYYgMA",
         type: "video/youtube",
       },
     ],
@@ -87,7 +87,7 @@ export function LeadershipMessage() {
                 <div className="relative mb-8">
                   <Quote className="absolute -top-2 -left-2 w-8 h-8 text-indigo-200" />
                   <blockquote className="text-gray-700 text-md leading-relaxed italic pl-6 border-l-4 border-indigo-200">
-                    “Our Department of English is dedicated to nurturing intellectually vibrant and articulate graduates through our dynamic undergraduate and Master’s programs. We take pride in our alumni and remain committed to advancing excellence in language, literature, research, and critical inquiry.”
+                    “Welcome to the Department of English at the University of Asia Pacific (UAP). Since its establishment in 2010, the department has grown into a vibrant academic community committed to excellence in teaching, research, and creative engagement. Today.........."
                   </blockquote>
                 </div>
 

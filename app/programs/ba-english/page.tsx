@@ -16,7 +16,6 @@ import {
   BookOpen, 
   Lightbulb, 
   Target, 
-  TrendingUp,
   CheckCircle,
   Star,
   Calendar,
@@ -24,33 +23,12 @@ import {
   Phone,
   Mail,
   Globe,
-  Zap,
-  Cpu,
-  Radio,
-  Settings,
-
-  Briefcase,
   CreditCard,
   Calculator,
   AlertTriangle,
   X,
   Trophy
 } from 'lucide-react'
-
-interface CareerPath {
-  id: string
-  title: string
-  description: string
-  icon: React.ReactNode
-  growth: string
-}
-
-interface Facility {
-  id: string
-  name: string
-  description: string
-  icon: React.ReactNode
-}
 
 interface GradeRow {
   id: string
@@ -89,26 +67,6 @@ interface ScholarshipOption {
   coverage: string
   eligibility: string
 }
-
-const careerPaths: CareerPath[] = [
-  {
-    id: '1',
-    title: 'Power Systems Engineer',
-    description: 'Design and maintain electrical power generation, transmission, and distribution systems.',
-    icon: <Zap className="w-8 h-8" />,
-    growth: '15% annually'
-  }
- 
-]
-
-const facilities: Facility[] = [
-  {
-    id: '1',
-    name: 'Advanced Electronics Lab',
-    description: 'State-of-the-art equipment for circuit design and testing',
-    icon: <Cpu className="w-6 h-6" />
-  }
-]
 
 const feeStructure: FeeStructure[] = [
 
@@ -451,29 +409,34 @@ export default function BSCEEEPage() {
       {/* Hero Section */}
       <div className="relative overflow-hidden bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 text-white">
         <div className="absolute inset-0 bg-black/20"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 via-transparent to-indigo-500/20"></div>
+        <div className="absolute -top-24 -left-24 w-80 h-80 bg-blue-400/25 rounded-full blur-3xl"></div>
+        <div className="absolute -bottom-28 -right-28 w-96 h-96 bg-indigo-400/25 rounded-full blur-3xl"></div>
         <div className="container mx-auto px-4 py-24 relative">
           <AnimatedSection animation="fadeIn" className="text-center">
-            <div className="flex justify-center mb-6">
-              <div className="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center backdrop-blur-sm">
-                <GraduationCap className="w-10 h-10 text-white" />
+            <div className="mx-auto max-w-5xl rounded-3xl bg-blue-900/60 backdrop-blur-sm border border-blue-200/25 shadow-2xl px-6 py-10 md:px-12 md:py-14">
+              <div className="flex justify-center mb-7">
+                <div className="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center">
+                  <GraduationCap className="w-10 h-10 text-white" />
+                </div>
               </div>
-            </div>
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">
-              Bachelor of Arts in
-              <span className="block text-yellow-300">English</span>
-            </h1>
-            <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed opacity-90">
-              Committed to Excellence
-            </p>
-            <div className="flex flex-col sm:flex-row gap-6 justify-center">
-              <Button size="lg" className="bg-yellow-500 hover:bg-yellow-400 text-black font-semibold">
-                <Award className="w-5 h-5 mr-2" />
-                Apply Now
-              </Button>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-900 font-semibold">
-                <BookOpen className="w-5 h-5 mr-2" />
-                Download Brochure
-              </Button>
+              <h1 className="text-5xl md:text-6xl font-bold mb-5">
+                Bachelor of Arts in
+                <span className="block text-yellow-300">English</span>
+              </h1>
+              <p className="text-xl md:text-2xl mb-9 max-w-4xl mx-auto leading-relaxed opacity-90">
+                Committed to Excellence
+              </p>
+              <div className="flex flex-col sm:flex-row gap-6 justify-center">
+                <Button size="lg" className="bg-yellow-500 hover:bg-yellow-400 text-black font-semibold">
+                  <Award className="w-5 h-5 mr-2" />
+                  Apply Now
+                </Button>
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-900 font-semibold">
+                  <BookOpen className="w-5 h-5 mr-2" />
+                  Download Brochure
+                </Button>
+              </div>
             </div>
           </AnimatedSection>
         </div>
@@ -670,38 +633,6 @@ export default function BSCEEEPage() {
                       </table>
                     </div>
                   </CardContent>
-                </Card>
-              </StaggeredItem>
-            ))}
-          </StaggeredGrid>
-        </AnimatedSection>
-
-        {/* Career Opportunities */}
-        <AnimatedSection animation="slideUp" delay={0.3} className="mb-16">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Career <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">Opportunities</span>
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our graduates are highly sought after by leading companies in Bangladesh and internationally. Explore the diverse career paths available to English graduates.
-            </p>
-          </div>
-          
-          <StaggeredGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {careerPaths.map((career) => (
-              <StaggeredItem key={career.id}>
-                <Card className="text-center p-6 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 h-full">
-                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white">
-                    {career.icon}
-                  </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">{career.title}</h3>
-                  <p className="text-gray-600 mb-4">{career.description}</p>
-                  <div className="space-y-2">
-                    <div className="flex items-center justify-center">
-                      <TrendingUp className="w-4 h-4 text-blue-500 mr-2" />
-                      <span className="text-sm font-medium text-gray-700"></span>
-                    </div>
-                  </div>
                 </Card>
               </StaggeredItem>
             ))}
@@ -1022,39 +953,14 @@ export default function BSCEEEPage() {
           </Card>
         </AnimatedSection>
 
-        {/* Facilities */}
-        <AnimatedSection animation="slideUp" delay={0.5} className="mb-16">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              First-Class <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600">Facilities</span>
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our state-of-the-art laboratories and facilities provide hands-on learning experiences that prepare you for real-world engineering challenges.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {facilities.map((facility) => (
-              <Card key={facility.id} className="p-6 hover:shadow-lg transition-shadow duration-300">
-                <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <div className="text-blue-600">{facility.icon}</div>
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">{facility.name}</h3>
-                    <p className="text-gray-600">{facility.description}</p>
-                  </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-        </AnimatedSection>
-
         {/* Call to Action */}
         <AnimatedSection animation="fadeIn" delay={0.6}>
           <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 text-white rounded-3xl p-16 text-center relative overflow-hidden">
             <div className="absolute inset-0 bg-black/10"></div>
-            <div className="relative z-10">
+            <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 via-transparent to-indigo-500/20"></div>
+            <div className="absolute -top-20 -left-20 w-72 h-72 bg-blue-400/20 rounded-full blur-3xl"></div>
+            <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-indigo-400/20 rounded-full blur-3xl"></div>
+            <div className="relative z-10 mx-auto max-w-5xl rounded-3xl bg-blue-900/50 backdrop-blur-sm border border-blue-200/25 px-8 py-10 md:px-12 md:py-14 shadow-2xl">
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
                 Ready to Start Your  Journey?
               </h2>

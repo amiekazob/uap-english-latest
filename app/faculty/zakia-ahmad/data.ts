@@ -133,19 +133,11 @@ export const facultyData: FacultyMember = {
   ],
   academicExperience: [],
   professionalMemberships: [
-    "Member, Executive Committee, Bangladesh English Language Teachers Association (BELTA), 2021–2025",
-    "Vice President, Bangladesh English Language Teachers Association (BELTA), 2025–2027",
-    "Life Member, Bangladesh English Language Teachers’ Association (BELTA)",
-    "Member, International Association of Teachers of English as a Foreign Language (IATEFL), United Kingdom",
-    "Life Member, Asian Association of Teachers of English as a Foreign Language (AsiaTEFL)",
-    "Life Member, Association of Teachers of Literatures in English, Bangladesh (ATLEB)",
-    "Executive Committee Member, English Department Alumni Society, University of Dhaka",
-    "Member, Governing Body, Central Women’s College, Tikatuli, Dhaka (2016–2020)",
-    "External Member, Curriculum Committee, Department of English, Notre Dame University Bangladesh (NDUB)",
-    "Editorial Board Member, Proceedings of the 29th MELTA International Conference, organized by MELTA, July 2021",
-    "English Language Editor, UUM Press, publisher of Scopus-indexed international journals from Malaysia",
-    "Editor, Convocation Souvenir of the University of Asia Pacific (UAP), Dhaka (9th, 10th, and 11th Convocation)",
-    "Peer Reviewer for international journals including Language Testing in Asia, Discover Education, International Journal of Information and Education Technology, Humanities & Social Sciences Communications, Journal of Adolescent Research, Asian Journal of Education and Social Studies, Asia Pacific Journal of Educators and Education, SAGE Open, and others"
+    "Member, Executive Committee, BELTA (2021–2025)",
+    "Life Member, BELTA",
+    "Member, IATEFL, UK",
+    "Life Member, AsiaTEFL",
+    "Member, Governing Body, Central Women’s College, Tikatuli, Dhaka (2016–2020)"
   ],
   recentPublications: [
     {

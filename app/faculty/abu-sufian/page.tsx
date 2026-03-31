@@ -24,7 +24,8 @@ export const metadata: Metadata = {
 
 export default function FacultyProfilePage() {
   const member = facultyData;
-
+
+
   const facultyMeta = facultyMembers.find((f) => f.id === member.id);
   const department = facultyMeta?.department ?? "Department of English";
   const school = facultyMeta?.school ?? "School of Humanities and Social Science";
@@ -90,18 +91,18 @@ export default function FacultyProfilePage() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <section className="lg:col-span-2 bg-white rounded-2xl shadow-lg p-8">
-            <div className="flex items-center mb-6">
+          <section className="lg:col-span-2 bg-white rounded-2xl shadow-lg p-6 lg:p-7">
+            <div className="flex items-center mb-4 lg:mb-5">
               <GraduationCap className="w-6 h-6 text-indigo-600 mr-3" />
               <h2 className="text-2xl font-bold text-gray-900">
                 Academic Qualifications
               </h2>
             </div>
-            <div className="space-y-4">
+            <div className="space-y-3">
               {member.education.map((edu, index) => (
                 <div
                   key={index}
-                  className="border-l-4 border-indigo-200 pl-4 py-2"
+                  className="border-l-4 border-indigo-200 pl-4 py-1"
                 >
                   <p className="font-semibold text-gray-900">{edu.degree}</p>
                   <p className="text-indigo-700 text-sm">{edu.institution}</p>
@@ -124,7 +125,7 @@ export default function FacultyProfilePage() {
               <ul className="space-y-2 text-gray-700 text-sm">
                 {member.researchInterests.map((area, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">â€¢</span>
+                    <span className="text-indigo-600 mr-2">•</span>
                     <span>{area}</span>
                   </li>
                 ))}
@@ -142,7 +143,7 @@ export default function FacultyProfilePage() {
                 <ul className="space-y-2 text-gray-700 text-sm">
                   {member.coursesTaught.map((course, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="text-indigo-600 mr-2">â€¢</span>
+                      <span className="text-indigo-600 mr-2">•</span>
                       <span>{course}</span>
                     </li>
                   ))}
@@ -168,14 +169,21 @@ export default function FacultyProfilePage() {
                     className="border-l-4 border-indigo-200 pl-4 py-2"
                   >
                     <p className="font-semibold text-gray-900">
-                      {pub.title}
+                      {pub.type === "Book" ? (
+                        <>
+                          <em>{pub.title}</em>
+                          <br />
+                        </>
+                      ) : (
+                        pub.title
+                      )}
                     </p>
                     <p className="text-gray-700">
                       <span className="italic">{pub.authors}</span>
                     </p>
                     <p className="text-gray-600">{pub.venue}</p>
                     <p className="text-gray-500 text-xs">
-                      {pub.type} â€¢ {pub.year}
+                      {pub.type} • {pub.year}
                     </p>
                     <div className="flex flex-wrap gap-4 mt-1">
                       {pub.doi && (
@@ -223,8 +231,8 @@ export default function FacultyProfilePage() {
                 <ul className="space-y-2 text-gray-700 text-sm">
                   {member.creativeWritings.map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="text-indigo-600 mr-2">â€¢</span>
-                      <span>{item}</span>
+                      <span className="text-indigo-600 mr-2">•</span>
+                      <span dangerouslySetInnerHTML={{ __html: item }} />
                     </li>
                   ))}
                 </ul>
@@ -277,7 +285,7 @@ export default function FacultyProfilePage() {
               <ul className="space-y-3 text-gray-700 text-sm">
                 {member.presentations.map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="text-indigo-600 mr-2">â€¢</span>
+                    <span className="text-indigo-600 mr-2">•</span>
                     <div>
                       <p className="font-semibold text-gray-900">
                         {item.title}

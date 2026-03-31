@@ -12,6 +12,8 @@ interface Slide {
   description: string
   ctaText?: string
   ctaAction?: () => void
+  hideContent?: boolean
+  overlayClass?: string
 }
 
 const slides: Slide[] = [
@@ -27,7 +29,9 @@ const slides: Slide[] = [
     image: "/images/hero/2.jpeg",
     title: "World-Class Research Facilities",
     description: "Discover cutting-edge laboratories and research opportunities that drive innovation and scientific breakthroughs",
-    ctaText: "Explore Research"
+    ctaText: "Explore Research",
+    hideContent: true,
+    overlayClass: "bg-black/0"
   },
   {
     id: 3,
@@ -62,12 +66,12 @@ export function HeroSection() {
     savedCallback.current = nextSlide;
   }, [nextSlide]);
 
-  // Auto-rotate slides every 8 seconds
+  // Auto-rotate slides every 12 seconds
   useEffect(() => {
     const tick = () => {
       savedCallback.current();
     }
-    const intervalId = setInterval(tick, 8000);
+    const intervalId = setInterval(tick, 12000);
 
     return () => clearInterval(intervalId);
   }, []);
@@ -102,42 +106,51 @@ export function HeroSection() {
             className="object-cover"
             priority={index === 0}
           />
-          <div className="absolute inset-0 bg-black/40" />
+          <div className={`absolute inset-0 ${slide.overlayClass ?? "bg-black/35"}`} />
         </div>
       ))}
 
       {/* Content */}
-      <div className="absolute inset-0 flex items-center justify-center z-10">
-        <div className="text-center text-white px-4 max-w-4xl">
-          <h1
-            className={`text-4xl md:text-6xl font-bold mb-6 transition-all duration-500 transform ${isTransitioning ? 'translate-y-4 opacity-0' : 'translate-y-0 opacity-100'
-              }`}
-          >
-            {slides[currentSlide].title}
-          </h1>
-          <p
-            className={`text-xl md:text-2xl mb-8 opacity-90 transition-all duration-500 delay-100 transform ${isTransitioning ? 'translate-y-4 opacity-0' : 'translate-y-0 opacity-90'
-              }`}
-          >
-            {slides[currentSlide].description}
-          </p>
-          <div
-            className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-500 delay-200 transform ${isTransitioning ? 'translate-y-4 opacity-0' : 'translate-y-0 opacity-100'
-              }`}
-          >
-            <Button size="lg" className="bg-pink-600 hover:bg-pink-700 text-white px-8 py-3">
-              {slides[currentSlide].ctaText}
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-white text-black hover:bg-white hover:text-blue-900 px-8 py-3"
+      {!slides[currentSlide].hideContent && (
+        <div className="absolute inset-0 z-10 flex items-center">
+          <div className="container mx-auto px-4">
+            <div
+              className={`relative max-w-3xl text-left text-white transition-all duration-500 transform ${isTransitioning ? "translate-y-4 opacity-0" : "translate-y-0 opacity-100"
+                }`}
             >
-              Learn More
-            </Button>
+              <div className="absolute inset-0 -z-10 rounded-3xl bg-gradient-to-r from-blue-950/80 via-blue-900/45 to-transparent" />
+              <div className="p-7 md:p-10">
+                <div className="inline-flex items-center gap-3 rounded-full bg-white/10 px-4 py-2 border border-white/20 mb-6">
+                  <span className="w-2 h-2 rounded-full bg-pink-400" />
+                  <span className="text-xs md:text-sm font-semibold tracking-wide text-white/90">
+                    Department of English, University of Asia Pacific
+                  </span>
+                </div>
+                <h1 className="text-4xl md:text-6xl font-extrabold leading-tight mb-5">
+                  {slides[currentSlide].title}
+                </h1>
+                <p className="text-lg md:text-2xl text-white/90 mb-8 max-w-2xl">
+                  {slides[currentSlide].description}
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-start">
+                  {slides[currentSlide].ctaText && (
+                    <Button size="lg" className="bg-pink-600 hover:bg-pink-700 text-white px-8 py-3">
+                      {slides[currentSlide].ctaText}
+                    </Button>
+                  )}
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3"
+                  >
+                    Learn More
+                  </Button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
+      )}
 
       {/* Navigation Arrows */}
       <button

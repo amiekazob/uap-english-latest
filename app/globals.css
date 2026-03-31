@@ -13,6 +13,12 @@ body {
   .text-balance {
     text-wrap: balance;
   }
+
+  @media (min-width: 1024px) {
+    .grid.grid-cols-1.lg\:grid-cols-3.gap-8 {
+      align-items: flex-start;
+    }
+  }
 }
 
 @layer base {
@@ -96,17 +102,6 @@ body {
   body {
     @apply bg-background text-foreground;
   }
-}
-
-.bg-gradient-to-b,
-.bg-gradient-to-bl,
-.bg-gradient-to-br,
-.bg-gradient-to-l,
-.bg-gradient-to-r,
-.bg-gradient-to-t,
-.bg-gradient-to-tl,
-.bg-gradient-to-tr {
-  background-image: none !important;
 }
 
 /* Navigation Menu Fixes */

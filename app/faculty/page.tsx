@@ -47,7 +47,7 @@ const HodCard = ({ member }: { member: FacultyMember }) => {
   return (
     <div className="bg-gradient-to-br from-indigo-50 via-white to-blue-50 rounded-3xl shadow-2xl overflow-hidden border border-indigo-100">
       <div className="p-8 lg:p-10 flex flex-col lg:flex-row items-center gap-10">
-        <div className="relative w-40 h-48 rounded-2xl overflow-hidden shadow-lg bg-gradient-to-br from-indigo-100 to-purple-100">
+        <div className="relative w-56 h-64 sm:w-64 sm:h-80 rounded-2xl overflow-hidden shadow-lg bg-gradient-to-br from-indigo-100 to-purple-100">
           <Image
             src={photo}
             alt={member.name}

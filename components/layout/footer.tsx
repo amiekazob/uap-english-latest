@@ -11,8 +11,8 @@ import { AnimatedSection } from "@/components/ui/animated-section"
 export function Footer() {
   return (
     <footer className="bg-[#222222] border-t border-gray-800 text-gray-300">
-      <div className="container mx-auto px-4 py-12">
-        <StaggeredGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6" scrollOptions={{ margin: "-100px" }}>
+      <div className="container mx-auto px-4 py-10">
+        <StaggeredGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" scrollOptions={{ margin: "-100px" }}>
           {/* Brand Section */}
           <StaggeredItem className="space-y-4">
             <Link href="/" className="flex items-center space-x-3">
@@ -151,23 +151,23 @@ export function Footer() {
           {/* Administrative Office Section */}
           <StaggeredItem className="space-y-4">
             <h3 className="font-semibold text-white">Administrative Office</h3>
-            <div className="text-sm space-y-2">
+            <div className="text-sm space-y-2 break-words">
               <div>
-                <p className="font-bold text-white">Md. Rahamat Ullah</p>
-                <p>Senior Administrative Officer</p>
-                <p>Phone: 58157091-4, Ext: 555</p>
-                <p>Mobile: 01717558922</p>
+                <p className="font-bold text-white">Mst. Shamima Sultana</p>
+                <p>Administrative Officer</p>
+                <p>Phone: +8802-41010626-9, Ext.: 333</p>
+                <p>Mobile: 01761111127</p>
                 <p>
-                  Email: <a href="mailto:dao.eee@uap-bd.edu" className="hover:underline hover:text-white">dao.eee@uap-bd.edu</a>
+                  Email: <a href="mailto:dao.eng@uap-bd.edu" className="break-all hover:underline hover:text-white">dao.eng@uap-bd.edu</a>
                 </p>
               </div>
               <div className="pt-2">
-                <p className="font-bold text-white">Md. Kamruzzaman</p>
+                <p className="font-bold text-white">Omar Faruk</p>
                 <p>Assistant Administrative Officer</p>
-                <p>Phone: 58157091-4, Ext: 555</p>
-                <p>Mobile: 01746120504</p>
+                <p>Phone: +8802-41010626-9,Ext.333</p>
+                <p>Mobile: 01905641132</p>
                 <p>
-                  Email: <a href="mailto:zaman_eee@uap-bd.edu" className="hover:underline hover:text-white">zaman_eee@uap-bd.edu</a>
+                  Email: <a href="mailto:omar.faruk@uap-bd.edu" className="break-all hover:underline hover:text-white">omar.faruk@uap-bd.edu</a>
                 </p>
               </div>
             </div>
@@ -203,7 +203,7 @@ export function Footer() {
         </StaggeredGrid>
 
         {/* Bottom Section */}
-        <AnimatedSection animation="fadeIn" delay={0.5} className="mt-12 pt-8 border-t border-gray-800">
+        <AnimatedSection animation="fadeIn" delay={0.5} className="mt-8 pt-6 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-sm text-gray-400">
               {siteConfig.name} © All rights reserved.

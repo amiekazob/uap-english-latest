@@ -3,15 +3,22 @@
   command = "npm run build"
 
 [build.environment]
-  NODE_VERSION = "18"
+  NODE_VERSION = "20"
   NEXT_TELEMETRY_DISABLED = "1"
-  NPM_FLAGS = "--legacy-peer-deps"
+  NPM_FLAGS = "--no-audit --no-fund"
+  NPM_VERSION = "10"
 
-# Redirect all requests to index.html for client-side routing
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  from = "/our-alumni-and-student-in-entrepreneurship/*"
+  to = "/campus-life/our-alumni-and-student-in-entrepreneurship/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/campus-life/entrepreneurship/:id"
+  to = "/campus-life/our-alumni-and-student-in-entrepreneurship/:id"
+  status = 301
+  force = true
 
 # Headers for security and performance
 [[headers]]

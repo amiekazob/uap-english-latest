@@ -39,12 +39,12 @@ export function Navbar() {
     <>
       {/* Top Header */}
       <div className="bg-blue-900 text-white py-2 text-sm" suppressHydrationWarning={true}>
-        <div className="container mx-auto px-4 flex justify-between items-center" suppressHydrationWarning={true}>
-          <div className="flex items-center space-x-4" suppressHydrationWarning={true}>
-            <span>📧 dao.english@uap-bd.edu</span>
-            <span>📞 +880-2-58157091</span>
+        <div className="container mx-auto px-4 flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center" suppressHydrationWarning={true}>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:space-x-4 text-center sm:text-left" suppressHydrationWarning={true}>
+            <span className="break-all">📧 dao.english@uap-bd.edu</span>
+            <span>📞 +8802-48114140</span>
           </div>
-          <div className="flex items-center space-x-4" suppressHydrationWarning={true}>
+          <div className="hidden sm:flex items-center space-x-4" suppressHydrationWarning={true}>
             <Link href="https://ucam.uap-bd.edu/Security/LogIn.aspx" className="hover:text-blue-200">Student Portal</Link>
             <Link href="https://ucam.uap-bd.edu/Security/LogIn.aspx" className="hover:text-blue-200">Faculty Portal</Link>
           </div>
@@ -196,38 +196,16 @@ export function Navbar() {
         <LoadingLink href="/campus-life/our-achievements" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
           Our Achievements
         </LoadingLink>
-        <LoadingLink href="/campus-life/our-alumni-and-student-in-entrepreneurship" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
-          Our Alumni & Students in Entrepreneurship
-        </LoadingLink>
-        <LoadingLink href="/campus-life/student-life-in-eee" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
-          Student Life in EEE
+        <LoadingLink href="/campus-life/student-life-in-english" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
+          Student Life in ENGLISH
         </LoadingLink>
         <LoadingLink href="/campus-life/clubs" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
           Clubs
-        </LoadingLink>
-        <LoadingLink href="/campus-life/student-organizations" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
-          Organizations
-        </LoadingLink>
-
-        <LoadingLink href="/campus-life/trips" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
-          Trips & Tours
         </LoadingLink>
       </div>
     </div>
   )}
 </div>
-
-              {/* Magazine */}
-              <LoadingLink
-                href="/magazine"
-                className={cn(
-                  "px-3 py-2 text-sm font-medium rounded-md transition-colors",
-                  "hover:bg-orange-50 hover:text-orange-600",
-                  pathname === '/magazine' ? 'bg-orange-50 text-orange-600' : 'text-gray-700'
-                )}
-              >
-                Magazine
-              </LoadingLink>
 
               {/* More */}
               <div className="relative group" suppressHydrationWarning={true}>
@@ -243,7 +221,7 @@ export function Navbar() {
                   <ChevronDown className="w-4 h-4" />
                 </button>
                 {openDropdown === 'more' && (
-                  <div className="absolute top-full left-0 mt-1 w-48 bg-white rounded-md shadow-lg border z-50">
+                  <div className="absolute top-full right-0 mt-1 w-48 bg-white rounded-md shadow-lg border z-50">
                     <div className="py-2">
                       <LoadingLink href="/class-routine" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Class Routine</LoadingLink>
                       <LoadingLink href="/exam-routine" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Exam Routine</LoadingLink>
@@ -341,17 +319,11 @@ export function Navbar() {
                   {openDropdown === 'mobile-campus-life' && (
                     <div className="pl-4 mt-2 space-y-2">
                       <LoadingLink href="/campus-life/our-achievements" className="block py-1 text-sm text-gray-600">Our Achievements</LoadingLink>
-                      <LoadingLink href="/campus-life/our-alumni-and-student-in-entrepreneurship" className="block py-1 text-sm text-gray-600">Our Alumni & Students in Entrepreneurship</LoadingLink>
-                      <LoadingLink href="/campus-life/student-life-in-eee" className="block py-1 text-sm text-gray-600">Student Life in EEE</LoadingLink>
+                      <LoadingLink href="/campus-life/student-life-in-english" className="block py-1 text-sm text-gray-600">Student Life in ENGLISH</LoadingLink>
                       <LoadingLink href="/campus-life/clubs" className="block py-1 text-sm text-gray-600">Clubs</LoadingLink>
-                      <LoadingLink href="/campus-life/student-organizations" className="block py-1 text-sm text-gray-600">Organizations</LoadingLink>
-
-                      <LoadingLink href="/campus-life/trips" className="block py-1 text-sm text-gray-600">Trips & Tours</LoadingLink>
                     </div>
                   )}
                 </div>
-
-                <LoadingLink href="/magazine" className="block py-2 font-medium">Magazine</LoadingLink>
 
                 <div>
                   <button

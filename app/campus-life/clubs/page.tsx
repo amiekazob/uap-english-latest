@@ -121,10 +121,10 @@ export default function ClubsPage() {
         {/* Header Section */}
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
-            List of UAP EEE Club/Society/Forum
+            List of UAP English Club/Society/Forum
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            The heart of co-curricular activities at UAP EEE Department lies in its diverse clubs and societies, which play a vital role in enhancing student skills and learning.
+            The heart of co-curricular activities in the Department of English at UAP lies in its vibrant clubs and societies, which help students build communication skills, creativity, leadership, and a strong academic culture beyond the classroom.
           </p>
         </div>
 

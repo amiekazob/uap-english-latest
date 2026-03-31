@@ -99,7 +99,7 @@ export default function StudentLifeDetailPage({ params }: StudentLifeDetailPageP
           <div className="max-w-4xl mx-auto">
             {/* Back Button */}
             <Link 
-              href="/campus-life/student-life-in-eee" 
+              href="/campus-life/student-life-in-english" 
               className="inline-flex items-center gap-2 text-blue-200 hover:text-white transition-colors mb-6 group"
             >
               <ChevronLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
@@ -302,7 +302,7 @@ export default function StudentLifeDetailPage({ params }: StudentLifeDetailPageP
           {/* Navigation */}
           <AnimatedSection>
             <div className="flex flex-col sm:flex-row gap-4 justify-between items-center pt-8 border-t border-gray-200">
-              <Link href="/campus-life/student-life-in-eee">
+              <Link href="/campus-life/student-life-in-english">
                 <Button variant="outline" className="flex items-center gap-2">
                   <ChevronLeft className="w-4 h-4" />
                   Back to Student Life

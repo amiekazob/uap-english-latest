@@ -1,8 +1,13 @@
+"use client"
+
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Home, Search, ArrowLeft } from "lucide-react"
+import { useRouter } from "next/navigation"
 
 export default function NotFound() {
+  const router = useRouter()
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-orange-50 flex items-center justify-center px-4">
       <div className="max-w-2xl mx-auto text-center">
@@ -40,11 +45,11 @@ export default function NotFound() {
             </Link>
           </Button>
           
-          <Button asChild variant="outline" className="border-blue-900 text-blue-900 hover:bg-blue-50 px-8 py-3">
-            <Link href="javascript:history.back()" className="flex items-center space-x-2">
+          <Button variant="outline" className="border-blue-900 text-blue-900 hover:bg-blue-50 px-8 py-3" onClick={() => router.back()}>
+            <span className="flex items-center space-x-2">
               <ArrowLeft className="w-5 h-5" />
               <span>Go Back</span>
-            </Link>
+            </span>
           </Button>
         </div>
 

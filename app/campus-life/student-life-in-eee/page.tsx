@@ -84,7 +84,7 @@ function JourneyGridCard({ activity, index }: { activity: StudentLifeType; index
         </div>
         
         <div className="relative">
-          <Link href={`/campus-life/student-life-in-eee/${activity.slug}`} className="block">
+          <Link href={`/campus-life/student-life-in-english/${activity.slug}`} className="block">
             <Image
               src={activity.coverImage || activity.images?.[0] || '/placeholder.jpg'}
               alt={activity.title}
@@ -112,7 +112,7 @@ function JourneyGridCard({ activity, index }: { activity: StudentLifeType; index
           </div>
           
           <h3 className="font-bold text-lg mb-2 line-clamp-2">
-            <Link href={`/campus-life/student-life-in-eee/${activity.slug}`} className="hover:text-indigo-600 transition-colors duration-300">
+            <Link href={`/campus-life/student-life-in-english/${activity.slug}`} className="hover:text-indigo-600 transition-colors duration-300">
               {activity.title}
             </Link>
           </h3>
@@ -149,7 +149,7 @@ function JourneyGridCard({ activity, index }: { activity: StudentLifeType; index
             "mt-auto w-full transition-all duration-300 text-white",
             getTimelineColor(activity.experienceType)
           )}>
-            <Link href={`/campus-life/student-life-in-eee/${activity.slug}`}>
+            <Link href={`/campus-life/student-life-in-english/${activity.slug}`}>
               Explore Experience
               <ChevronRight className="w-4 h-4 ml-2" />
             </Link>
@@ -273,9 +273,9 @@ export default function StudentLifePage() {
       <div className="container mx-auto px-4 py-16">
         {/* Hero Section */}
         <AnimatedSection animation="fadeIn" className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Student Life in EEE</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Student Life in English</h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Discover the vibrant student life experiences, academic achievements, and personal growth stories from our EEE department students.
+            Discover the vibrant student life experiences, academic achievements, and personal growth stories from our Department of English students.
           </p>
         </AnimatedSection>
 
@@ -315,7 +315,7 @@ export default function StudentLifePage() {
         <AnimatedSection animation="slideUp" delay={0.2} className="mb-16">
           <div className="text-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              {selectedPerspective === 'student' ? 'Your Journey Through EEE' : 'Faculty Engagement Areas'}
+              {selectedPerspective === 'student' ? 'Your Journey Through English' : 'Faculty Engagement Areas'}
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
               {selectedPerspective === 'student'

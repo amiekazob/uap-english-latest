@@ -14,7 +14,6 @@ import {
   Users,
   MessageSquare,
   Smartphone,
-  Printer,
   GraduationCap
 } from "lucide-react"
 
@@ -33,39 +32,35 @@ interface UniversityContact {
   address: string
   phone: string
   pabx: string
-  fax: string
-  mobiles: string[]
   email: string
 }
 
 const universityContact: UniversityContact = {
-  type: "University of Asia Pacific - Admission Office",
+  type: "University of Asia Pacific (UAP)",
   address: "74/A, Green Road, Dhaka - 1205, Bangladesh",
-  phone: "+8802-48114140",
-  pabx: "+8802-58157091-4, +8802-58157096 (Ext - 210, 211, 212, 213, 215)",
-  fax: "+8802-58157097",
-  mobiles: ["+8801731681081", "+8801768544208", "+8801714088321", "+8801789050383"],
-  email: "admission@uap-bd.edu"
+  phone: "+8802-41010626-9",
+  pabx: "+8802-41010626-9",
+  email: "info@uap-bd.edu"
 }
 
 const deptContacts: ContactInfo[] = [
   {
     id: "1",
-    name: "Md. Rahamat Ullah",
-    title: "Senior Administrative Officer",
-    phone: "58157091-4",
-    extension: "555",
-    mobile: "01717558922",
-    email: "dao.eee@uap-bd.edu"
+    name: "Mst. Shamima Sultana",
+    title: "Administrative Officer",
+    phone: "+8802-41010626-9",
+    extension: "333",
+    mobile: "01761111127",
+    email: "dao.eng@uap-bd.edu"
   },
   {
     id: "2",
-    name: "Md. Kamruzzaman",
+    name: "Omar Faruk",
     title: "Assistant Administrative Officer",
-    phone: "58157091-4",
-    extension: "555",
-    mobile: "01746120504",
-    email: "zaman_eee@uap-bd.edu"
+    phone: "+8802-41010626-9",
+    extension: "333",
+    mobile: "01905641132",
+    email: "omar.faruk@uap-bd.edu"
   }
 ]
 
@@ -73,9 +68,8 @@ const deptContacts: ContactInfo[] = [
 
 export default function ContactUsPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-orange-50">
-      {/* Hero Section */}
-      <AnimatedSection className="relative py-20 bg-gradient-to-r from-blue-900 to-blue-700 text-white overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50">
+      <AnimatedSection className="relative py-20 bg-indigo-900 text-white overflow-hidden">
         <div className="absolute inset-0 bg-black/20" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -83,20 +77,20 @@ export default function ContactUsPage() {
               Contact Us
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-blue-100">
-              Get in touch with our department and university administration
+              Department of English, University of Asia Pacific (UAP)
             </p>
-            <div className="flex flex-wrap justify-center gap-6 text-sm">
+            <div className="inline-flex flex-wrap justify-center gap-6 text-sm bg-white/10 backdrop-blur-sm px-6 py-4 rounded-xl border border-white/20">
               <div className="flex items-center space-x-2">
                 <MapPin className="w-5 h-5" />
                 <span>Green Road, Dhaka</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Phone className="w-5 h-5" />
-                <span>+8802-48114140</span>
+                <span>+8802-41010626-9 (Ext: 333)</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail className="w-5 h-5" />
-                <span>admission@uap-bd.edu</span>
+                <span>dao.eng@uap-bd.edu</span>
               </div>
             </div>
           </div>
@@ -109,29 +103,28 @@ export default function ContactUsPage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold text-gray-900 mb-4">
-                University of Asia Pacific
+                Department of English Office
               </h2>
               <p className="text-xl text-gray-600">
-                General admission and university information
+                Contact information and office hours
               </p>
             </div>
 
-            <Card className="p-8 shadow-lg border-2 border-blue-100 bg-gradient-to-br from-blue-50 to-white">
+            <Card className="p-8 shadow-lg border-0 bg-gradient-to-br from-indigo-50 to-white">
               <CardHeader className="text-center pb-6">
-                <div className="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <MapPin className="w-8 h-8 text-white" />
+                <div className="w-16 h-16 bg-indigo-700 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Users className="w-8 h-8 text-white" />
                 </div>
                 <CardTitle className="text-2xl font-bold text-gray-900">
-                  Admission Office
+                  Department Office
                 </CardTitle>
                 <CardDescription className="text-gray-600">
-                  For general inquiries, admissions, and university information
+                  For general inquiries and administrative support
                 </CardDescription>
               </CardHeader>
               
               <CardContent>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {/* Address */}
                   <div className="space-y-6">
                     <div className="flex items-start space-x-4">
                       <div className="p-2 bg-blue-100 rounded-lg">
@@ -148,8 +141,8 @@ export default function ContactUsPage() {
                         <Phone className="w-5 h-5 text-green-600" />
                       </div>
                       <div>
-                        <h4 className="font-semibold text-gray-900 mb-1">Telephone</h4>
-                        <p className="text-gray-600">{universityContact.phone}</p>
+                        <h4 className="font-semibold text-gray-900 mb-1">Office Phone</h4>
+                        <p className="text-gray-600">{universityContact.phone} (Ext: 333)</p>
                       </div>
                     </div>
 
@@ -162,34 +155,9 @@ export default function ContactUsPage() {
                         <p className="text-gray-600 text-sm">{universityContact.pabx}</p>
                       </div>
                     </div>
-
-                    <div className="flex items-start space-x-4">
-                      <div className="p-2 bg-orange-100 rounded-lg">
-                        <Printer className="w-5 h-5 text-orange-600" />
-                      </div>
-                      <div>
-                        <h4 className="font-semibold text-gray-900 mb-1">FAX</h4>
-                        <p className="text-gray-600">{universityContact.fax}</p>
-                      </div>
-                    </div>
                   </div>
 
-                  {/* Mobile & Email */}
                   <div className="space-y-6">
-                    <div className="flex items-start space-x-4">
-                      <div className="p-2 bg-blue-100 rounded-lg">
-                        <Smartphone className="w-5 h-5 text-blue-600" />
-                      </div>
-                      <div>
-                        <h4 className="font-semibold text-gray-900 mb-2">Mobile Numbers</h4>
-                        <div className="space-y-1">
-                          {universityContact.mobiles.map((mobile, index) => (
-                            <p key={index} className="text-gray-600 text-sm">{mobile}</p>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-
                     <div className="flex items-start space-x-4">
                       <div className="p-2 bg-red-100 rounded-lg">
                         <Mail className="w-5 h-5 text-red-600" />
@@ -198,7 +166,7 @@ export default function ContactUsPage() {
                         <h4 className="font-semibold text-gray-900 mb-1">Email</h4>
                         <a 
                           href={`mailto:${universityContact.email}`}
-                          className="text-blue-600 hover:text-blue-800 transition-colors"
+                          className="text-indigo-700 hover:text-indigo-900 transition-colors"
                         >
                           {universityContact.email}
                         </a>
@@ -230,24 +198,24 @@ export default function ContactUsPage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold text-gray-900 mb-4">
-                EEE Department Administration
+                Department Administration
               </h2>
               <p className="text-xl text-gray-600">
-                Direct contact with our department administrative staff
+                Administrative staff contacts for the Department of English
               </p>
             </div>
 
             <StaggeredContainer className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {deptContacts.map((contact) => (
-                <Card key={contact.id} className="p-6 hover:shadow-lg transition-all duration-300 bg-white border-2 border-orange-100">
+                <Card key={contact.id} className="p-6 hover:shadow-lg transition-all duration-300 bg-gradient-to-br from-white to-indigo-50 border-0 shadow-md">
                   <CardHeader className="text-center pb-4">
-                    <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <User className="w-8 h-8 text-orange-600" />
+                    <div className="w-16 h-16 bg-gradient-to-br from-indigo-100 to-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <User className="w-8 h-8 text-indigo-700" />
                     </div>
                     <CardTitle className="text-xl font-bold text-gray-900">
                       {contact.name}
                     </CardTitle>
-                    <Badge className="bg-orange-100 text-orange-800 border-orange-200">
+                    <Badge className="bg-indigo-100 text-indigo-800 border-indigo-200">
                       {contact.title}
                     </Badge>
                   </CardHeader>
@@ -303,39 +271,48 @@ export default function ContactUsPage() {
 
 
       {/* Contact Form Section */}
-      <AnimatedSection className="py-20 bg-gradient-to-r from-blue-900 to-blue-700 text-white" delay={0.8}>
+      <AnimatedSection className="relative py-20 bg-indigo-900 text-white overflow-hidden" delay={0.8}>
+        <div className="absolute inset-0 bg-black/20" />
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-4xl mx-auto text-center relative z-10">
             <h2 className="text-4xl font-bold mb-6">
               Send Us a Message
             </h2>
             <p className="text-xl mb-8 text-blue-100">
-              Have a specific question? We'd love to hear from you.
+              For inquiries related to the Department of English
             </p>
             
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-8 border border-white/20">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
-                <div className="space-y-2">
+                <div className="space-y-2 rounded-xl bg-white/10 border border-white/20 p-5">
                   <MessageSquare className="w-8 h-8 mx-auto text-orange-400" />
                   <h3 className="font-semibold">General Inquiries</h3>
-                  <p className="text-sm text-blue-100">For general questions about our programs</p>
+                  <p className="text-sm text-blue-100">Programs, events, and departmental information</p>
                 </div>
-                <div className="space-y-2">
+                <div className="space-y-2 rounded-xl bg-white/10 border border-white/20 p-5">
                   <GraduationCap className="w-8 h-8 mx-auto text-orange-400" />
                   <h3 className="font-semibold">Admissions</h3>
-                  <p className="text-sm text-blue-100">For admission-related queries</p>
+                  <p className="text-sm text-blue-100">Admission guidance and requirements</p>
                 </div>
-                <div className="space-y-2">
+                <div className="space-y-2 rounded-xl bg-white/10 border border-white/20 p-5">
                   <Users className="w-8 h-8 mx-auto text-orange-400" />
                   <h3 className="font-semibold">Academic Support</h3>
-                  <p className="text-sm text-blue-100">For current students and academic matters</p>
+                  <p className="text-sm text-blue-100">Student support and academic matters</p>
                 </div>
               </div>
               
-              <div className="mt-8">
-                <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-white">
-                  <Mail className="w-5 h-5 mr-2" />
-                  Contact Form (Coming Soon)
+              <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <Button asChild size="lg" className="bg-orange-500 hover:bg-orange-600 text-white">
+                  <a href="mailto:dao.eng@uap-bd.edu">
+                    <Mail className="w-5 h-5 mr-2" />
+                    Email Department Office
+                  </a>
+                </Button>
+                <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-indigo-900">
+                  <a href="/faculty">
+                    <Users className="w-5 h-5 mr-2" />
+                    Meet Our Faculty
+                  </a>
                 </Button>
               </div>
             </div>
@@ -344,7 +321,7 @@ export default function ContactUsPage() {
       </AnimatedSection>
 
       {/* Location Section */}
-      <AnimatedSection className="py-20 bg-gray-50" delay={1.0}>
+      <AnimatedSection className="py-20 bg-gradient-to-br from-slate-50 via-white to-indigo-50" delay={1.0}>
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">

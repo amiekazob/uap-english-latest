@@ -104,14 +104,6 @@ export const facultyMembers: FacultyMember[] = [
     role: "Assistant Professor",
   },
   {
-    id: "mohammed-farman-ullah-bhuiyan",
-    name: "Mohammed Farman Ullah Bhuiyan",
-    designation: "Assistant Professor",
-    department: "Department of English",
-    school: "School of Humanities and Social Science",
-    role: "Assistant Professor",
-  },
-  {
     id: "subrina-islam",
     name: "Ms. Subrina Islam",
     designation: "Assistant Professor",
@@ -146,14 +138,6 @@ export const facultyMembers: FacultyMember[] = [
   {
     id: "kazi-amzad-hossain",
     name: "Mr. Kazi Amzad Hossain",
-    designation: "Lecturer",
-    department: "Department of English",
-    school: "School of Humanities and Social Science",
-    role: "Lecturer",
-  },
-  {
-    id: "fariha-rubaiyat-khan",
-    name: "Ms. Fariha Rubaiyat Khan",
     designation: "Lecturer",
     department: "Department of English",
     school: "School of Humanities and Social Science",

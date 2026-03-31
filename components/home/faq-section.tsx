@@ -160,7 +160,7 @@ export function FAQSection() {
                 href="tel:+8801234567890" 
                 className="inline-flex items-center justify-center px-6 py-3 bg-gray-100 text-gray-700 font-semibold rounded-lg hover:bg-gray-200 transition-colors duration-200"
               >
-                Call: +880 123 456 7890
+                Call: +8802-48114140
               </a>
             </div>
           </div>

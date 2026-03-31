@@ -6,7 +6,7 @@ const socialLinks = [
   {
     name: "Facebook",
     icon: Facebook,
-    href: "https://www.facebook.com/uap.bd.edu/",
+    href: "https://www.facebook.com/UAPBDDhaka/",
   },
   {
     name: "Twitter",

@@ -236,7 +236,7 @@ export const facultyData: FacultyMember = {
     }
   ],
   creativeWritings: [
-    "Contributed 50+ poems to international poetry anthologies: Voice of Monarch Butterflies (Amazon USA, 2016); Apple Fruits of an Old Oak (Kew Gardens Press, USA, 2016); Where Are You From? (Amazon USA, 2017); Dandelion in a Vase of Roses (Johnson Publication, USA, 2017); Persian Sugar in English Tea (Volume III, Amazon USA, 2018); UNMASKED: Reflection on Virus-time (Heliconia Press, Singapore, 2020)."
+    "Contributed 50+ poems to international poetry anthologies:<br /><em>Voice of Monarch Butterflies</em> (Amazon USA, 2016);<br /><em>Apple Fruits of an Old Oak</em> (Kew Gardens Press, USA, 2016);<br /><em>Where Are You From?</em> (Amazon USA, 2017);<br /><em>Dandelion in a Vase of Roses</em> (Johnson Publication, USA, 2017);<br /><em>Persian Sugar in English Tea</em> (Volume III, Amazon USA, 2018);<br /><em>UNMASKED: Reflection on Virus-time</em> (Heliconia Press, Singapore, 2020)."
   ],
   administrativeRoles: [
     {

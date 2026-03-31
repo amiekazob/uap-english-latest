@@ -120,14 +120,19 @@ export default function ResearchPage() {
       {/* Hero Section */}
       <AnimatedSection className="relative py-20 bg-gradient-to-r from-blue-900 to-blue-700 text-white overflow-hidden">
         <div className="absolute inset-0 bg-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 via-transparent to-indigo-500/20" />
+        <div className="absolute -top-24 -left-24 w-72 h-72 bg-blue-400/25 rounded-full blur-3xl" />
+        <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-indigo-400/25 rounded-full blur-3xl" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">
-              Research
-            </h1>
-            <p className="text-xl md:text-2xl mb-8 text-blue-100">
-              Department of English
-            </p>
+            <div className="inline-block bg-blue-600/30 backdrop-blur-sm px-8 py-6 rounded-2xl border border-blue-200/30 shadow-xl">
+              <h1 className="text-5xl md:text-6xl font-bold mb-3">
+                Research
+              </h1>
+              <p className="text-xl md:text-2xl text-blue-100">
+                Department of English
+              </p>
+            </div>
           </div>
         </div>
       </AnimatedSection>

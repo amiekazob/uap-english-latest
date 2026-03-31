@@ -20,7 +20,6 @@ import {
   Mail,
   Globe,
   Zap,
-  Cpu,
   Radio,
   Settings,
   BarChart3,
@@ -37,13 +36,6 @@ interface CareerPath {
   description: string
   averageSalary: string
   growthRate: string
-  icon: React.ReactNode
-}
-
-interface Facility {
-  id: string
-  name: string
-  description: string
   icon: React.ReactNode
 }
 
@@ -112,16 +104,6 @@ const careerPaths: CareerPath[] = [
   }
 ]
 
-const facilities: Facility[] = [
-  {
-    id: '1',
-    name: 'Advanced Research Labs',
-    description: 'State-of-the-art research facilities with latest equipment',
-    icon: <Cpu className="w-6 h-6" />
-  }
- 
-]
-
 const feeStructure: FeeStructure[] = [
   {
     id: '1',
@@ -172,33 +154,42 @@ const admissionRequirements = [
 
 export default function MScEEEPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
+    <div className="min-h-screen bg-slate-50">
       <div className="container mx-auto px-4 py-8">
         {/* Hero Section */}
         <AnimatedSection animation="fadeIn" className="text-center mb-16">
-          <div className="max-w-4xl mx-auto">
-            <Badge className="mb-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-4 py-2">
-              Graduate Program
-            </Badge>
-            <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6">
-              Master of Arts in
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600">
-                Applied Linguistics and ELT
-              </span>
-            </h1>
-            <p className="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
-              Advance your career with cutting-edge research and specialized knowledge in Applied Linguistics and ELT. Join our graduate program designed for innovation and excellence.
-            </p>
-            
-            <div className="flex flex-wrap justify-center gap-4 mb-8">
-              {programHighlights.map((highlight, index) => (
-                <Badge key={index} variant="outline" className="px-3 py-1 text-sm">
-                  {highlight}
+          <div className="max-w-6xl mx-auto">
+            <div className="relative overflow-hidden rounded-3xl bg-blue-900 text-white px-6 py-12 md:px-12 md:py-16 shadow-2xl">
+              <div className="absolute inset-0 bg-black/20" />
+              <div className="absolute -top-20 -left-24 w-96 h-96 bg-blue-600/30 rounded-full blur-3xl" />
+              <div className="absolute -bottom-24 -right-24 w-[28rem] h-[28rem] bg-indigo-500/25 rounded-full blur-3xl" />
+              <div className="relative">
+                <Badge className="mb-4 bg-blue-700 text-white px-4 py-2 border border-white/10">
+                  Graduate Program
                 </Badge>
-              ))}
+                <h1 className="text-5xl md:text-7xl font-bold mb-6">
+                  Master of Arts in
+                  <span className="block text-yellow-300">
+                    Applied Linguistics and ELT
+                  </span>
+                </h1>
+                <p className="text-xl md:text-2xl text-blue-100 mb-8 leading-relaxed max-w-4xl mx-auto">
+                  Advance your career with specialized knowledge in Applied Linguistics and ELT. Join our graduate program designed for innovation and excellence.
+                </p>
+                
+                <div className="flex flex-wrap justify-center gap-3">
+                  {programHighlights.map((highlight, index) => (
+                    <Badge
+                      key={index}
+                      variant="outline"
+                      className="px-3 py-1 text-sm text-white border-white/30 bg-white/10"
+                    >
+                      {highlight}
+                    </Badge>
+                  ))}
+                </div>
+              </div>
             </div>
-            
-
           </div>
         </AnimatedSection>
 
@@ -207,7 +198,7 @@ export default function MScEEEPage() {
         <AnimatedSection animation="slideUp" delay={0.15} className="mb-16">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Vision <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">&amp; Mission</span>
+              Vision <span className="text-indigo-700">&amp; Mission</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Department of English, M.A. in Applied Linguistics and ELT, University of Asia Pacific.
@@ -296,7 +287,7 @@ export default function MScEEEPage() {
         <AnimatedSection animation="slideUp" delay={0.3} className="mb-16">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Admission <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">Requirements</span>
+              Admission <span className="text-purple-700">Requirements</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Join our selective graduate program designed for ambitious engineers ready to push the boundaries of technology.
@@ -322,7 +313,7 @@ export default function MScEEEPage() {
         <AnimatedSection animation="slideUp" delay={0.5} className="mb-16">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Course <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-600">Summary</span>
+              Course <span className="text-indigo-700">Summary</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Graduate courses for the M.A. in Applied Linguistics and ELT (M.A. in English), each typically comprising 3 credits unless otherwise specified.
@@ -382,7 +373,7 @@ export default function MScEEEPage() {
         <AnimatedSection animation="slideUp" delay={0.6} className="mb-16">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Tuition <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-blue-600">Fees</span>
+              Tuition <span className="text-blue-700">Fees</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Competitive graduate program fees with transparent pricing structure.
@@ -424,38 +415,12 @@ export default function MScEEEPage() {
           </div>
         </AnimatedSection>
 
-        {/* Research Facilities */}
-        <AnimatedSection animation="slideUp" delay={0.7} className="mb-16">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Research <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600">Facilities</span>
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Access world-class research facilities and collaborate with leading faculty on cutting-edge projects.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {facilities.map((facility) => (
-              <Card key={facility.id} className="p-6 hover:shadow-lg transition-shadow duration-300">
-                <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <div className="text-blue-600">{facility.icon}</div>
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">{facility.name}</h3>
-                    <p className="text-gray-600">{facility.description}</p>
-                  </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-        </AnimatedSection>
-
         {/* Call to Action */}
         <AnimatedSection animation="fadeIn" delay={0.8}>
-          <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 text-white rounded-3xl p-16 text-center relative overflow-hidden">
-            <div className="absolute inset-0 bg-black/10"></div>
+          <div className="bg-blue-900 text-white rounded-3xl p-16 text-center relative overflow-hidden">
+            <div className="absolute inset-0 bg-black/20"></div>
+            <div className="absolute -top-20 -left-24 w-96 h-96 bg-blue-600/30 rounded-full blur-3xl" />
+            <div className="absolute -bottom-24 -right-24 w-[28rem] h-[28rem] bg-indigo-500/25 rounded-full blur-3xl" />
             <div className="relative z-10">
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
                 Ready to Advance Your Career?
