@@ -26,7 +26,7 @@ export function Footer() {
                 University of Asia Pacific
               </span><br />
               <span>
-                Main Campus, Level-5, 74/A
+                Main Campus, Level-3, 74/A
               </span> <br />
               <span>
                 Green Road, Dhaka-1205
