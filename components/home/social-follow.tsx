@@ -39,7 +39,7 @@ export function SocialFollow() {
             Follow Us on Social Media
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            Connect with us on our social channels for the latest updates, events, and stories from the EEE department.
+            Connect with us on our social channels for the latest updates, events, and stories from the English department.
           </p>
           <div className="flex justify-center items-center flex-wrap gap-4 md:gap-6">
             {socialLinks.map((social) => (
