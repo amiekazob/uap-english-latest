@@ -16,7 +16,7 @@ export function LeadershipMessage() {
     fluid: true,
     sources: [
       {
-        src: "https://youtu.be/UQGaZaYYgMA",
+        src: "https://youtu.be/udeoF_mL6iA",
         type: "video/youtube",
       },
     ],
