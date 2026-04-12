@@ -137,7 +137,7 @@ export function Navbar() {
                   pathname === '/faculty' ? 'bg-orange-50 text-orange-600' : 'text-gray-700'
                 )}
               >
-                Faculties
+                Faculty
               </LoadingLink>
 
               {/* Research and Publications */}
