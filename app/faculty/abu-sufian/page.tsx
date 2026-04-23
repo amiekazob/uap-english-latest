@@ -132,24 +132,6 @@ export default function FacultyProfilePage() {
               </ul>
             </div>
 
-            {member.coursesTaught && member.coursesTaught.length > 0 && (
-              <div>
-                <div className="flex items-center mb-4">
-                  <Users className="w-6 h-6 text-indigo-600 mr-3" />
-                  <h2 className="text-xl font-bold text-gray-900">
-                    Courses Taught
-                  </h2>
-                </div>
-                <ul className="space-y-2 text-gray-700 text-sm">
-                  {member.coursesTaught.map((course, index) => (
-                    <li key={index} className="flex items-start">
-                      <span className="text-indigo-600 mr-2">•</span>
-                      <span>{course}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
           </section>
         </div>
 
@@ -332,6 +314,27 @@ export default function FacultyProfilePage() {
                   </div>
                 ))}
               </div>
+            </div>
+          </section>
+        )}
+
+        {member.coursesTaught && member.coursesTaught.length > 0 && (
+          <section className="container mx-auto px-0">
+            <div className="bg-white rounded-2xl shadow-lg p-8">
+              <div className="flex items-center mb-4">
+                <Users className="w-6 h-6 text-indigo-600 mr-3" />
+                <h2 className="text-2xl font-bold text-gray-900">
+                  Courses Taught
+                </h2>
+              </div>
+              <ul className="space-y-2 text-gray-700 text-sm">
+                {member.coursesTaught.map((course, index) => (
+                  <li key={index} className="flex items-start">
+                    <span className="text-indigo-600 mr-2">•</span>
+                    <span>{course}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </section>
         )}

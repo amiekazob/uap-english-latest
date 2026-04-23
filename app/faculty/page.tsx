@@ -96,28 +96,12 @@ export default function FacultyPage() {
   const associateProfessors = facultyMembers.filter(m => m.role === 'Associate Professor');
   const assistantProfessors = facultyMembers.filter(m => m.role === 'Assistant Professor');
   const lecturers = facultyMembers.filter(m => m.role === 'Lecturer');
-
-  const FacultySection = ({
-    members,
-    bgColor = "bg-gray-50"
-  }: {
-    members: FacultyMember[];
-    bgColor?: string;
-  }) => {
-    if (members.length === 0) return null;
-
-    return (
-      <div className={`${bgColor} py-12 rounded-2xl mb-12`}>
-        <div className="container mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {members.map(member => (
-              <FacultyCard key={member.id} member={member} />
-            ))}
-          </div>
-        </div>
-      </div>
-    );
-  };
+  const otherFacultyMembers = [
+    ...professors,
+    ...associateProfessors,
+    ...assistantProfessors,
+    ...lecturers
+  ];
 
   return (
     <div className="bg-white">
@@ -142,10 +126,13 @@ export default function FacultyPage() {
           </div>
         )}
 
-        <FacultySection members={professors} bgColor="bg-blue-50" />
-        <FacultySection members={associateProfessors} bgColor="bg-indigo-50" />
-        <FacultySection members={assistantProfessors} bgColor="bg-purple-50" />
-        <FacultySection members={lecturers} bgColor="bg-gray-50" />
+        {otherFacultyMembers.length > 0 && (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {otherFacultyMembers.map(member => (
+              <FacultyCard key={member.id} member={member} />
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

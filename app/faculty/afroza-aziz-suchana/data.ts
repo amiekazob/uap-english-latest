@@ -23,6 +23,7 @@ export type FacultyMember = {
     | "Assistant Professor"
     | "Lecturer"
     | "On Leave";
+  points?: number;
   image: string;
   bio: string;
   email: string;
@@ -45,7 +46,7 @@ export type FacultyMember = {
   professionalMemberships?: string[];
 
   recentPublications?: {
-    type: "Journal" | "Conference";
+    type: "Journal" | "Conference" | "Book";
     title: string;
     authors: string;
     venue: string;

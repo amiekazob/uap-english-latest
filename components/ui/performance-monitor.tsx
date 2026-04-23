@@ -19,7 +19,7 @@ export function usePerformanceMonitor() {
         const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming
         const paint = performance.getEntriesByType('paint')
         
-        const loadTime = navigation.loadEventEnd - navigation.navigationStart
+        const loadTime = navigation.loadEventEnd - navigation.startTime
         const renderTime = paint.find(entry => entry.name === 'first-contentful-paint')?.startTime || 0
         
         // Memory usage (if available)

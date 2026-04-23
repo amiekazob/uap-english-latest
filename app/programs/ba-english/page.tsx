@@ -432,7 +432,7 @@ export default function BSCEEEPage() {
                   <Award className="w-5 h-5 mr-2" />
                   Apply Now
                 </Button>
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-900 font-semibold">
+                <Button size="lg" variant="outline" className="border-white text-blue-600 hover:bg-white hover:text-blue-900 font-semibold">
                   <BookOpen className="w-5 h-5 mr-2" />
                   Download Brochure
                 </Button>
@@ -973,7 +973,7 @@ export default function BSCEEEPage() {
                   Apply for Admission
                 </Button>
                 <Link href="/contact-us">
-                  <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-900 font-semibold">
+                  <Button size="lg" variant="outline" className="border-white text-blue-600 hover:bg-white hover:text-blue-900 font-semibold">
                     <Phone className="w-5 h-5 mr-2" />
                     Contact Admissions
                   </Button>

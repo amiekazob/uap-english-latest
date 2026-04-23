@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { LoadingLink } from "@/components/ui/loading-link"
 import { usePathname } from "next/navigation"
 import { useState, useEffect } from "react"
@@ -58,7 +59,14 @@ export function Navbar() {
             {/* Logo and Department Name */}
             <LoadingLink href="/" className="flex items-center space-x-3">
               <div className="w-16 h-16 flex items-center justify-center" suppressHydrationWarning={true}>
-                <img src="/images/logo.png" alt="University of Asia Pacific Logo" className="w-full h-full object-contain" />
+                <Image
+                  src="/images/logo.png"
+                  alt="University of Asia Pacific Logo"
+                  width={64}
+                  height={64}
+                  className="w-full h-full object-contain"
+                  priority
+                />
               </div>
               <div className="flex flex-col" suppressHydrationWarning={true}>
                 <span className="text-lg font-bold text-gray-900">Department of English</span>
@@ -207,29 +215,17 @@ export function Navbar() {
   )}
 </div>
 
-              {/* More */}
-              <div className="relative group" suppressHydrationWarning={true}>
-                <button
-                  className={cn(
-                    "px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center space-x-1",
-                    "hover:bg-orange-50 hover:text-orange-600",
-                    openDropdown === 'more' ? 'bg-orange-50 text-orange-600' : 'text-gray-700'
-                  )}
-                  onClick={() => toggleDropdown('more')}
-                >
-                  <span>More</span>
-                  <ChevronDown className="w-4 h-4" />
-                </button>
-                {openDropdown === 'more' && (
-                  <div className="absolute top-full right-0 mt-1 w-48 bg-white rounded-md shadow-lg border z-50">
-                    <div className="py-2">
-                      <LoadingLink href="/class-routine" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Class Routine</LoadingLink>
-                      <LoadingLink href="/exam-routine" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Exam Routine</LoadingLink>
-                      <LoadingLink href="/contact-us" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Contact Us</LoadingLink>
-                    </div>
-                  </div>
+              {/* Contact Us */}
+              <LoadingLink
+                href="/contact-us"
+                className={cn(
+                  "px-3 py-2 text-sm font-medium rounded-md transition-colors",
+                  "hover:bg-orange-50 hover:text-orange-600",
+                  pathname === '/contact-us' ? 'bg-orange-50 text-orange-600' : 'text-gray-700'
                 )}
-              </div>
+              >
+                Contact Us
+              </LoadingLink>
             </nav>
 
 
@@ -325,22 +321,7 @@ export function Navbar() {
                   )}
                 </div>
 
-                <div>
-                  <button
-                    className="flex items-center justify-between w-full py-2 text-left font-medium"
-                    onClick={() => toggleDropdown('mobile-more')}
-                  >
-                    <span>More</span>
-                    <ChevronDown className={cn("w-4 h-4 transition-transform", openDropdown === 'mobile-more' && 'rotate-180')} />
-                  </button>
-                  {openDropdown === 'mobile-more' && (
-                    <div className="pl-4 mt-2 space-y-2">
-                      <LoadingLink href="/class-routine" className="block py-1 text-sm text-gray-600">Class Routine</LoadingLink>
-                      <LoadingLink href="/exam-routine" className="block py-1 text-sm text-gray-600">Exam Routine</LoadingLink>
-                      <LoadingLink href="/contact-us" className="block py-1 text-sm text-gray-600">Contact Us</LoadingLink>
-                    </div>
-                  )}
-                </div>
+                <LoadingLink href="/contact-us" className="block py-2 font-medium">Contact Us</LoadingLink>
 
               </div>
             </div>

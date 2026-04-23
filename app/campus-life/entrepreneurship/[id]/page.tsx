@@ -18,9 +18,9 @@ export async function generateStaticParams() {
 }
 
 interface EntrepreneurshipDetailPageProps {
-  params: {
+  params: Promise<{
     id: string
-  }
+  }>
 }
 
 // Format date utility
@@ -68,8 +68,9 @@ const getTypeColor = (type: string) => {
   }
 }
 
-export default function EntrepreneurshipDetailPage({ params }: EntrepreneurshipDetailPageProps) {
-  const venture = entrepreneurshipData.find(v => v.id === params.id)
+export default async function EntrepreneurshipDetailPage({ params }: EntrepreneurshipDetailPageProps) {
+  const { id } = await params
+  const venture = entrepreneurshipData.find(v => v.id === id)
   
   if (!venture) {
     notFound()

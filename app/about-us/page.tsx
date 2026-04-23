@@ -171,7 +171,7 @@ export default function AboutUsPage() {
               <Button asChild size="lg" variant="secondary" className="bg-white text-indigo-700 hover:bg-gray-100">
                 <Link href="/faculty">Our Faculty</Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-indigo-700">
+              <Button asChild size="lg" variant="outline" className="border-white text-blue-600 hover:bg-white hover:text-indigo-700">
                 <Link href="/contact-us">Contact Us</Link>
               </Button>
             </div>

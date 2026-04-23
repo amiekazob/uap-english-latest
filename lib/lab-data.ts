@@ -4,8 +4,14 @@ export interface Lab {
   description: string;
   category: 'Electronics' | 'Power' | 'Communications' | 'Control' | 'Computer' | 'Research';
   image: string;
+  location?: string;
+  supervisor?: string;
   equipment: string[];
   applications: string[];
+  learningOutcomes?: string[];
+  safetyRequirements?: string[];
+  assessmentMethods?: string[];
+  industryRelevance?: string[];
   capacity: number;
 }
 

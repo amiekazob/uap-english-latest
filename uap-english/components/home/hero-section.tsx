@@ -141,7 +141,7 @@ export function HeroSection() {
                   <Button
                     size="lg"
                     variant="outline"
-                    className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3"
+                    className="border-white text-blue-600 hover:bg-white hover:text-blue-900 px-8 py-3"
                   >
                     Learn More
                   </Button>

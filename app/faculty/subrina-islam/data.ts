@@ -14,7 +14,8 @@ export type FacultyMember = {
     | "Associate Professor"
     | "Assistant Professor"
     | "Lecturer"
-    | "On Leave";
+    | "On Leave"
+    | "Head of the Department";
   image: string;
   bio: string;
   email: string;
@@ -36,16 +37,7 @@ export type FacultyMember = {
 
   professionalMemberships?: string[];
 
-  recentPublications?: {
-    type: "Journal" | "Conference";
-    title: string;
-    authors: string;
-    venue: string;
-    year: number;
-    impactFactor?: number;
-    doi?: string;
-    url?: string;
-  }[];
+  recentPublications?: any;
 
   administrativeRoles?: {
     title: string;

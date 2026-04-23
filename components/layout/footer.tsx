@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Instagram, Facebook, Twitter, Linkedin } from "lucide-react"
@@ -17,7 +18,13 @@ export function Footer() {
           <StaggeredItem className="space-y-4">
             <Link href="/" className="flex items-center space-x-3">
               <div className="w-12 h-12 flex items-center justify-center">
-                <img src="/images/logo.png" alt="University of Asia Pacific Logo" className="w-full h-full object-contain" />
+                <Image
+                  src="/images/logo.png"
+                  alt="University of Asia Pacific Logo"
+                  width={48}
+                  height={48}
+                  className="w-full h-full object-contain"
+                />
               </div>
               <span className="font-bold text-lg text-white">{siteConfig.name}</span>
             </Link>

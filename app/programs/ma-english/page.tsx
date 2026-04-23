@@ -432,7 +432,7 @@ export default function MScEEEPage() {
                 <Button size="lg" className="bg-white text-blue-900 hover:bg-gray-100">
                   Apply for Admission
                 </Button>
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-900">
+                <Button size="lg" variant="outline" className="border-white text-blue-600 hover:bg-white hover:text-blue-900">
                   Schedule Campus Visit
                 </Button>
               </div>

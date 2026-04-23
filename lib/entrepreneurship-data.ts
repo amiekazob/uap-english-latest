@@ -12,12 +12,13 @@ export interface EntrepreneurshipType {
   }[]
   highlights: string[]
   category: string
-  type: 'startup' | 'business' | 'innovation' | 'social-enterprise' | 'tech-venture'
+  type: 'startup' | 'business' | 'innovation' | 'social-enterprise' | 'tech-venture' | 'student-startup'
   link: string
   founder?: string
   company?: string
   valuation?: string
   employees?: string
+  contact?: string
 }
 
 export const entrepreneurshipData: EntrepreneurshipType[] = [

@@ -4,6 +4,25 @@ export interface AcademicProfile {
   profileId?: string;
 }
 
+export interface Publication {
+  type: "Journal" | "Conference" | "Book";
+  title: string;
+  authors: string;
+  venue: string;
+  year: number;
+  impactFactor?: number;
+  doi?: string;
+  url?: string;
+  journal?: string;
+  conference?: string;
+  publisher?: string;
+}
+
+export type RecentPublications = Publication[] & {
+  journalPapers?: Publication[];
+  conferencePapers?: Publication[];
+};
+
 export type FacultyMember = {
   id: string;
   name: string;
@@ -14,7 +33,9 @@ export type FacultyMember = {
     | "Associate Professor"
     | "Assistant Professor"
     | "Lecturer"
-    | "On Leave";
+    | "On Leave"
+    | "Head of the Department";
+  points?: number;
   image: string;
   bio: string;
   email: string;
@@ -36,16 +57,7 @@ export type FacultyMember = {
 
   professionalMemberships?: string[];
 
-  recentPublications?: {
-    type: "Journal" | "Conference";
-    title: string;
-    authors: string;
-    venue: string;
-    year: number;
-    impactFactor?: number;
-    doi?: string;
-    url?: string;
-  }[];
+  recentPublications?: RecentPublications;
 
   administrativeRoles?: {
     title: string;
@@ -53,6 +65,19 @@ export type FacultyMember = {
     period: string;
     description?: string;
   }[];
+
+  researcherIds?: {
+    platform: string;
+    id: string;
+    url?: string;
+  }[];
+
+  researchExperience?: {
+    period: string;
+    focus: string[];
+  }[];
+
+  academicScholarships?: string[];
 
   academicProfiles?: AcademicProfile[];
 };

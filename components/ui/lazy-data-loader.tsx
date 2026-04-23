@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 
 // Generic lazy data loader hook
-export function useLazyData<T>(importFn: () => Promise<{ default: T } | T>, deps: any[] = []) {
+export function useLazyData<T>(importFn: () => Promise<{ default: T } | T>, deps: unknown[] = []) {
   const [data, setData] = useState<T | null>(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<Error | null>(null)
@@ -21,7 +21,10 @@ export function useLazyData<T>(importFn: () => Promise<{ default: T } | T>, deps
         const result = await importFn()
         if (isMounted) {
           // Handle both default exports and named exports
-          const loadedData = 'default' in result ? result.default : result
+          const loadedData =
+            typeof result === "object" && result !== null && "default" in result
+              ? result.default
+              : result
           setData(loadedData as T)
         }
       } catch (err) {

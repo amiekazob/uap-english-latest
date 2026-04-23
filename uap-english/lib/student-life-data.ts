@@ -23,6 +23,7 @@ export interface StudentLifeType {
     duration?: string
     participants?: number
     academicYear?: string
+    externalLink?: string
   }
   // Simplified engagement - just difficulty level
   engagement: {
@@ -74,13 +75,13 @@ export const studentLifeData: StudentLifeType[] = [
     }
   ],
   achievements: [
-    'GPA-5 in both SSC and HSC (Science Group)',
+    'GPA 5.00 in SSC and HSC with a strong academic foundation',
     'Vice Chancellor’s Award in 1st and 2nd semesters at UAP',
-    'Current CGPA: 3.99 out of 4.00',
-    'Champion of "Codex 1.0" Programming Contest',
-    'Top 3 placements in several thana-level competitions',
-    'Event Coordinator of Programming and AI Club (EEE, UAP)',
-    'Travels 76 km daily to attend university classes'
+    'Current CGPA: 3.99 out of 4.00 in undergraduate studies',
+    'Active leadership role in language-focused club activities',
+    'Recognized for communication and event coordination skills',
+    'Maintains consistent academic performance despite long daily commute',
+    'Represents an interdisciplinary mindset as an English major'
   ],
   tags: [
     'academic-excellence',
@@ -140,9 +141,10 @@ export const studentLifeData: StudentLifeType[] = [
   ],
 
   achievements: [
-    '1st Place – International Mother Language Day Quiz Competition at Notre Dame College Mymensingh',
-    'Consistent participant in co-curricular events at UAP',
-    'Actively involved in workshops, clubs, and student activities'
+    '1st Place in International Mother Language Day Quiz Competition (Notre Dame College, Mymensingh)',
+    'Active participant in debate, recitation, poetry, and language events',
+    'Consistent involvement in workshops, clubs, and student activities',
+    'Built strong public speaking and communication confidence through co-curricular engagement'
   ],
 
   tags: [
@@ -207,10 +209,10 @@ export const studentLifeData: StudentLifeType[] = [
     }
   ],
   achievements: [
-    "Participated in Pitha Utsab 1431 with a group-run stall",
-    "Joined Codex 1.0 programming contest",
-    "Attended Techtron 2025 and explored student tech projects",
-    "Photography selected for UAP EEE Photo Exhibition"
+    "Selected as Class Representative (CR), reflecting peer trust and leadership",
+    "Active participation in cultural and campus engagement programs",
+    "Strengthened teamwork, coordination, and event-management skills",
+    "Balanced coursework, assignments, and co-curricular involvement successfully"
   ],
   tags: [
     "friendship",
@@ -267,12 +269,12 @@ export const studentLifeData: StudentLifeType[] = [
       }
     ],
     achievements: [
-      'Survived first semester without dropping out',
-      'Made lifelong friends in study group',
-      'Built first working circuit',
-      'Stopped getting lost on campus',
-      'Found my passion for electronics',
-      'Became the go-to person for lab help'
+      'Successfully adapted to university life in the first semester',
+      'Built a dependable study circle and peer support network',
+      'Improved academic confidence through regular class participation',
+      'Developed stronger reading, writing, and presentation habits',
+      'Found clear motivation for pursuing English studies',
+      'Became an active and supportive member of the classroom community'
     ],
     tags: ['freshman-year', 'survival', 'friendship', 'discovery', 'personal-growth', 'belonging'],
     category: 'student-stories',

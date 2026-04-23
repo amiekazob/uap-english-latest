@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useRef, useId, useEffect } from "react";
 import { ChevronRight, ChevronLeft } from "lucide-react";
+import Image from "next/image";
 
 interface SlideData {
   title: string;
@@ -88,10 +89,12 @@ const Slide = ({ slide, index, current, handleSlideClick }: SlideProps) => {
               : "none"
           }}
         >
-          <img
+          <Image
             className="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000 ease-in-out"
             src={src}
             alt={title}
+            fill
+            sizes="(max-width: 768px) 70vw, 70vmin"
             onLoad={imageLoaded}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />

@@ -60,6 +60,8 @@ export default function TakadAhmedChowdhuryProfilePage() {
             <Badge className="mt-4 bg-indigo-600 text-white px-4 py-1 text-sm">
               Associate Professor and Head
             </Badge>
+            <p className="text-sm text-gray-700 mt-3 text-center">{department}</p>
+            <p className="text-xs text-gray-500 text-center">{school}</p>
           </div>
 
           <div className="flex-1 space-y-4">
@@ -69,8 +71,6 @@ export default function TakadAhmedChowdhuryProfilePage() {
             <p className="text-lg md:text-xl text-indigo-700 font-semibold">
               {member.title}
             </p>
-            <p className="text-sm text-gray-700 mt-2">{department}</p>
-            <p className="text-xs text-gray-500">{school}</p>
             <div className="flex flex-col sm:flex-row gap-4 text-sm text-gray-700">
               {member.email && (
                 <div className="flex items-center">

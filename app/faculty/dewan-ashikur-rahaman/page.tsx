@@ -88,7 +88,7 @@ export default function FacultyProfilePage() {
                 className="w-64 h-80 object-cover object-top rounded-2xl shadow-xl"
                 priority
               />
-              {member.role === 'Head of the Department' && (
+              {member.role === 'HOD' && (
                 <Badge className="absolute -top-2 -right-2 bg-indigo-600 text-white px-3 py-1">
                   HOD
                 </Badge>

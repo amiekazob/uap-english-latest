@@ -15,6 +15,7 @@ export type FacultyMember = {
     | "Assistant Professor"
     | "Lecturer"
     | "On Leave";
+  points?: number;
   image: string;
   bio: string;
   email: string;

@@ -176,12 +176,12 @@ export default function StudentLifeDetailPage({ params }: StudentLifeDetailPageP
                 </Card>
               )}
               
-              {activity.impact?.reach && (
+              {activity.impact && (
                 <Card className="border-0 shadow-lg">
                   <CardContent className="p-6 text-center">
                     <Users className="w-8 h-8 text-purple-600 mx-auto mb-3" />
                     <h3 className="font-bold text-gray-900 mb-2">Impact Reach</h3>
-                    <p className="text-gray-700">{activity.impact.reach}</p>
+                    <p className="text-gray-700">{activity.impact}</p>
                   </CardContent>
                 </Card>
               )}
@@ -264,28 +264,6 @@ export default function StudentLifeDetailPage({ params }: StudentLifeDetailPageP
             </div>
           )}
 
-          {/* Achievements */}
-          {activity.achievements && activity.achievements.length > 0 && (
-            <AnimatedSection className="mb-12">
-              <Card className="border-0 shadow-lg bg-gradient-to-r from-blue-50 to-purple-50">
-                <CardContent className="p-8">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
-                    <Trophy className="w-6 h-6 text-yellow-600" />
-                    Key Achievements
-                  </h2>
-                  <ul className="space-y-3">
-                    {activity.achievements.map((achievement, index) => (
-                      <li key={index} className="flex items-start gap-3">
-                        <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0" />
-                        <span className="text-gray-700">{achievement}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </CardContent>
-              </Card>
-            </AnimatedSection>
-          )}
-          
           {/* Tags */}
           {activity.tags && activity.tags.length > 0 && (
             <AnimatedSection className="mb-12">

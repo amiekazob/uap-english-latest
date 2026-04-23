@@ -41,11 +41,11 @@ export const achievementsData: Achievement[] = [
    }
     ],
     highlights: [
-      "BAETE accreditation received in 2014",
-      "891 graduates produced since 2004",
-      "Graduates eligible for IEB membership",
-      "Quality education meeting international standards",
-      "Consistent graduate production every year"
+      "ELC UAP received the Best Club Partner Award at DUET English Language Festival 2025",
+      "Department of English students secured 3rd place in Poster Presentation",
+      "Sadia Tasnim Shailey achieved 4th place in the English Olympiad",
+      "Strong inter-university collaboration through English language activities",
+      "Recognition of student participation, communication, and creative expression"
     ],
     category: "Accreditation",
     type: "recognition",
@@ -70,11 +70,11 @@ export const achievementsData: Achievement[] = [
    
   ],
   highlights: [
-    "First-ever negative pressure canopy prototype from UAP",
-    "COVID-19 healthcare innovation",
-    "Developed by EEE student Sakhawat Hossen Rakib",
-    "Supervised by Dr. Khondkar Siddique-e-Rabbani",
-    "Contribution to biomedical engineering and public health"
+    "Edited novel published internationally by Partridge Publishing, Singapore",
+    "Foreword authored by Dr. Abu Sufian",
+    "Book invited for display at the LA Times Festival of Books 2026",
+    "Reflects active contribution to creative writing and literary scholarship",
+    "Highlights the Department of English's global academic and creative presence"
   ],
   category: "Research & Innovation",
   type: "innovation",
@@ -98,10 +98,10 @@ export const achievementsData: Achievement[] = [
 }
   ],
   highlights: [
-    "Champion in IDEA Contest – Mujib Borsho IT Carnival 2020",
-    "National recognition for innovation",
-    "Team: UAP_JUVENILE_SQUAD",
-    "Promoting student-led tech solutions"
+    "Mr. Takad Ahmed Chowdhury elected Vice President (1) of BELTA (2025-2027)",
+    "National-level recognition of academic leadership in English language education",
+    "Strengthens UAP English representation in a major professional teachers' network",
+    "Supports future teacher development, research exchange, and policy dialogue"
   ],
   category: "Competition",
   type: "competition",

@@ -10,13 +10,13 @@ export async function generateStaticParams() {
 }
 
 interface NewsPageProps {
-  params: {
+  params: Promise<{
     slug: string
-  }
+  }>
 }
 
-export default function NewsPage({ params }: NewsPageProps) {
-  const { slug } = params
+export default async function NewsPage({ params }: NewsPageProps) {
+  const { slug } = await params
 
   const event = NewsEvents.find(e => e.link === `/news/${slug}`)
 

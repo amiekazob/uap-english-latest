@@ -3,16 +3,18 @@
 import { useInView } from "framer-motion"
 import { useRef } from "react"
 
+const easeOut: [number, number, number, number] = [0.16, 1, 0.3, 1]
+
 export interface ScrollAnimationOptions {
   threshold?: number
   triggerOnce?: boolean
-  margin?: string
+  margin?: `${number}px` | `${number}px ${number}px ${number}px ${number}px`
 }
 
 export function useScrollAnimation(options: ScrollAnimationOptions = {}) {
   const ref = useRef(null)
   const isInView = useInView(ref, {
-    threshold: options.threshold || 0.1,
+    amount: options.threshold || 0.1,
     once: options.triggerOnce !== false, // Default to true
     margin: options.margin || "-100px"
   })
@@ -27,7 +29,7 @@ export const fadeInVariants = {
     opacity: 1,
     transition: {
       duration: 0.6,
-      ease: "easeOut"
+      ease: easeOut
     }
   }
 }
@@ -39,7 +41,7 @@ export const slideUpVariants = {
     y: 0,
     transition: {
       duration: 0.6,
-      ease: "easeOut"
+      ease: easeOut
     }
   }
 }
@@ -51,7 +53,7 @@ export const slideInFromLeftVariants = {
     x: 0,
     transition: {
       duration: 0.6,
-      ease: "easeOut"
+      ease: easeOut
     }
   }
 }
@@ -63,7 +65,7 @@ export const slideInFromRightVariants = {
     x: 0,
     transition: {
       duration: 0.6,
-      ease: "easeOut"
+      ease: easeOut
     }
   }
 }
@@ -75,7 +77,7 @@ export const scaleInVariants = {
     scale: 1,
     transition: {
       duration: 0.6,
-      ease: "easeOut"
+      ease: easeOut
     }
   }
 }
@@ -97,7 +99,7 @@ export const staggerItemVariants = {
     y: 0,
     transition: {
       duration: 0.5,
-      ease: "easeOut"
+      ease: easeOut
     }
   }
 }

@@ -1,6 +1,6 @@
 "use client"
 
-import React, { ReactNode, useRef, useEffect, useState } from 'react'
+import React, { ReactNode, useRef } from 'react'
 import { motion, useInView, useReducedMotion } from 'framer-motion'
 import { cn } from '@/lib/utils'
 
@@ -32,7 +32,7 @@ const optimizedVariants = {
 // Optimized transition settings
 const optimizedTransition = {
   duration: 0.4, // Reduced from longer durations
-  ease: "easeOut", // Use string easing instead of array
+  ease: [0.16, 1, 0.3, 1] as [number, number, number, number],
 }
 
 export function OptimizedAnimatedSection({
@@ -132,7 +132,7 @@ export function OptimizedStaggeredContainer({
   staggerDelay?: number
 }) {
   const ref = useRef<HTMLDivElement>(null)
-  const isInView = useInView(ref, { threshold: 0.1, once: true })
+  const isInView = useInView(ref, { amount: 0.1, once: true })
   const shouldReduceMotion = useReducedMotion()
   
   if (shouldReduceMotion) {

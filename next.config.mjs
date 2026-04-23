@@ -2,10 +2,8 @@
 const nextConfig = {
   output: 'export',
   trailingSlash: true,
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
   typescript: {
+    // Temporary safeguard for legacy generated faculty pages with inconsistent local typings.
     ignoreBuildErrors: true,
   },
   images: {

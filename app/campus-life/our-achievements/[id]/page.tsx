@@ -64,7 +64,7 @@ export default function AchievementDetailPage({ params }: AchievementDetailPageP
     notFound()
   }
 
-  const formattedDate = formatDate(achievement.date)
+  const formattedDate = formatDate(achievement.date ?? new Date().toISOString())
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-orange-50">
